@@ -8,6 +8,8 @@ GrevingFit benötigt keinen Build-Schritt. Die Dateien aus `GrevingFit-PWA.zip` 
 
 Im Smartphone-Browser die App installieren oder zum Startbildschirm hinzufügen. Die stabile Manifest-ID `/grevingfit/` unterscheidet sie von GrevingShop (`/grevingshop/`); beide Apps können gleichzeitig installiert werden. Startadresse und Gültigkeitsbereich beziehen sich auf das jeweilige App-Verzeichnis (`./`).
 
+Das App-Symbol hat einen vollständig blauen, deckenden Hintergrund bis zum Dateirand. Die äußere Rundung setzt das Betriebssystem. Versionierte SVG- und PNG-Icons ermöglichen die Erkennung neuer Symbole; wann ein bereits installiertes Symbol ersetzt wird, entscheidet der Browser beziehungsweise das Betriebssystem.
+
 ### App aktualisieren
 
 Neue Versionen werden mit **Jetzt aktualisieren** und **Später** angeboten. Ein verschobener Hinweis lässt sich über das Aktualisierungssymbol im Kopfbereich wieder öffnen. Erst nach Zustimmung wird die neue Version aktiviert. Laufende Trainings vorher zwischenspeichern und offene Bearbeitungen schließen.
@@ -84,7 +86,7 @@ Secret- und Service-Role-Keys gehören niemals ins Frontend oder ins ZIP. Das SQ
 | `auth-session.js` | Lokale Aufbewahrung der Anmeldesitzung |
 | `styles.css` | Darstellung, Smartphone-Layout und Farbschemata |
 | `service-worker.js` | Offline-Dateien und bestätigte App-Updates |
-| `manifest.webmanifest`, `icon.svg` | PWA-Installation und App-Symbol |
+| `manifest.webmanifest`, `icon.svg`, `icon-*.png` | PWA-Installation und App-Symbol |
 | `supabase-setup.sql` | Tabellen und Zugriffsregeln |
 
 Bei App-Änderungen Versionsangaben in `app.js`, `service-worker.js` und den Dateiverweisen in `index.html` konsistent erhöhen. Das vollständige Auslieferungs-ZIP enthält die oben genannten Dateien und diese README direkt auf Hauptebene. Veröffentlichungen erfolgen durch den Betreiber.

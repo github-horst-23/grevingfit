@@ -1,7 +1,7 @@
-const VERSION='84';
-const CACHE='grevingfit-v84';
+const VERSION='85';
+const CACHE='grevingfit-v85';
 const CONTROL='grevingfit-update-control';
-const ASSETS=['./','./index.html','./styles.css?v=84','./app.js?v=84','./auth-session.js?v=84','./manifest.webmanifest','./icon.svg'];
+const ASSETS=['./','./index.html','./styles.css?v=85','./app.js?v=85','./auth-session.js?v=85','./manifest.webmanifest','./icon.svg?v=85','./icon-180.png?v=85','./icon-192.png?v=85','./icon-512.png?v=85'];
 const approvedKey=()=>new URL('./__approved_app_cache__',self.registration.scope).href;
 async function approvedCache(){const state=await caches.open(CONTROL),saved=await state.match(approvedKey());return saved?await saved.text():CACHE}
 async function setApproved(name){const state=await caches.open(CONTROL);await state.put(approvedKey(),new Response(name))}

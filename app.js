@@ -286,7 +286,7 @@ window.addEventListener('resize',updateInputEditingState);
 window.addEventListener('orientationchange',()=>{inputViewportHeight=window.visualViewport?.height||innerHeight;updateInputEditingState()});
 
 // App-Aktualisierung wie in GrevingShop: erst nach ausdrücklicher Bestätigung.
-const APP_VERSION='84';
+const APP_VERSION='85';
 let updateRegistration=null,updateWorker=null,availableVersion='',updateApplying=false,updateReloaded=false;
 function offerUpdate(worker,version){
  if(!worker||!version||version===APP_VERSION||(availableVersion&&Number(version)<Number(availableVersion)))return;
