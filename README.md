@@ -49,7 +49,7 @@ Beim Speichern erhält die Einheit das aktuelle Datum. Freie Trainings können z
 
 ### Verlauf und Auswertung
 
-Der Verlauf zeigt gespeicherte Einheiten mit Satzwerten und Übungsnotizen. Daraus lassen sich Vorlagen mit den durchgeführten Übungen erstellen. Einheiten desselben Tages können zusammengeführt werden; die App schlägt dies vor. Löschaktionen für Einheiten, Vorlagen und Übungen lassen sich unmittelbar rückgängig machen.
+Der Verlauf zeigt gespeicherte Einheiten mit Satzwerten und Übungsnotizen. Über **Einheit bearbeiten** lassen sich Name, Datum, Dauer, Übungen, Durchführung, geplante Sätze, Satzwerte und Notizen nachträglich korrigieren. Sätze und Übungen können ergänzt oder entfernt werden; Cardio unterstützt Minuten und Sekunden. Erst **Änderungen speichern** übernimmt die Bearbeitung. Alle Auswertungen verwenden anschließend den korrigierten Verlauf. Die Änderung wird mit dem aktiven Profil synchronisiert und kann unmittelbar rückgängig gemacht werden. Ein zwischenzeitlich geänderter Eintrag wird nicht unbemerkt überschrieben. Daraus lassen sich Vorlagen mit den durchgeführten Übungen erstellen. Einheiten desselben Tages können zusammengeführt werden; die App schlägt dies vor. Löschaktionen für Einheiten, Vorlagen und Übungen lassen sich unmittelbar rückgängig machen.
 
 Die Auswertung bietet:
 
@@ -83,6 +83,7 @@ Secret- und Service-Role-Keys gehören niemals ins Frontend oder ins ZIP. Das SQ
 | --- | --- |
 | `index.html` | App-Grundgerüst |
 | `app.js` | Training, Profile, Synchronisierung und Bedienung |
+| `history-editor.js` | Nachträgliche Bearbeitung abgeschlossener Einheiten |
 | `auth-session.js` | Lokale Aufbewahrung der Anmeldesitzung |
 | `styles.css` | Darstellung, Smartphone-Layout und Farbschemata |
 | `service-worker.js` | Offline-Dateien und bestätigte App-Updates |

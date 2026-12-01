@@ -458,3 +458,17 @@ body{background:radial-gradient(ellipse at 50% -15%,#dceaff 0,transparent 46%),v
 .template-list .exercise-more-menu button{display:block;width:100%;min-height:44px;padding:10px 12px;border:0;border-radius:8px;background:transparent;color:var(--text);font-weight:500;line-height:1.4;font-family:inherit;font-size:14px;text-align:left}
 .template-list .exercise-more-menu button:hover{background:var(--panel2)}
 :root[data-font-size="large"] .template-exercise-name{font-size:16px}
+
+/* Abgeschlossene Einheiten unabhängig vom laufenden Training bearbeiten. */
+#modal.history-edit-dialog{width:min(760px,calc(100% - 24px));max-height:90dvh;padding:20px;overflow-y:auto}
+.history-edit-dialog .history-edit-exercise{padding:14px;margin:16px 0;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.history-edit-exercise-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.history-edit-exercise-head h3{margin:0;font-size:15px;min-width:0}
+.history-edit-exercise-head .button{flex-shrink:0}.history-edit-set-fields{border:0;padding:0;margin:6px 0 12px;min-width:0}.history-edit-set-fields[hidden]{display:none}
+.history-edit-set-row,.history-edit-set-head{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 44px;gap:6px;align-items:center;margin:6px 0}.history-edit-set-head{font-size:11px;color:var(--muted);text-align:center}
+.history-edit-dialog .history-edit-set-row input{width:100%;min-width:0;min-height:44px;border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:9px;padding:8px;text-align:center;font-size:16px}
+.history-edit-dialog .history-edit-set-row .icon-action{width:44px;min-width:44px;height:44px;min-height:44px;padding:0}
+.history-edit-dialog .field input,.history-edit-dialog .field select,.history-edit-dialog .field textarea{min-width:0;max-width:100%;font-size:16px}.history-edit-dialog .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.history-edit-dialog .field{min-width:0}
+.history-edit-dialog .history-edit-status{margin:12px 0;min-height:16px}.history-edit-dialog .history-edit-actions{flex-wrap:wrap}.history-edit-dialog .history-edit-actions .button{min-height:44px}
+@media(max-width:520px){#modal.history-edit-dialog{padding:16px}.history-edit-dialog .history-edit-exercise{padding:10px}.history-edit-dialog .form-grid{grid-template-columns:minmax(0,1fr)}.history-edit-dialog .history-edit-actions{display:grid;grid-template-columns:1fr}.history-edit-exercise-head .button{font-size:12px;padding:8px}.history-edit-dialog .history-edit-set-row{gap:4px}}
+
+.history-edit-dialog .field[hidden]{display:none}
