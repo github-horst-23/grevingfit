@@ -16,9 +16,9 @@ Neue Versionen werden mit **Jetzt aktualisieren** und **Später** angeboten. Ein
 
 ## Anmeldung und Profile
 
-Über **?** im Kopfbereich oder **Settings → Anmelden** mit E-Mail-Adresse und bestehendem Kontopasswort anmelden. Das freigegebene Familienprofil wird automatisch zugeordnet. Die App bietet keine Registrierung; die vier Konten müssen in Supabase bereitgestellt sein. Bei der ersten Anmeldung gilt das dort eingerichtete Initialpasswort.
+Über **?** im Kopfbereich oder **Einstellungen → Anmelden** mit E-Mail-Adresse und bestehendem Kontopasswort anmelden. Das freigegebene Familienprofil wird automatisch zugeordnet. Die App bietet keine Registrierung; die vier Konten müssen in Supabase bereitgestellt sein. Bei der ersten Anmeldung gilt das dort eingerichtete Initialpasswort.
 
-GrevingFit und GrevingShop verwenden dieselben Supabase-Konten. Unter **Settings → Passwort ändern** lassen sich aktuelles Passwort, neues Passwort und Wiederholung eingeben. Das neue Passwort muss mindestens acht Zeichen lang sein und gilt für beide Apps.
+GrevingFit und GrevingShop verwenden dieselben Supabase-Konten. Unter **Einstellungen → Passwort ändern** lassen sich aktuelles Passwort, neues Passwort und Wiederholung eingeben. Das neue Passwort muss mindestens acht Zeichen lang sein und gilt für beide Apps.
 
 Anmeldungen werden lokal für 30 Tage seit der letzten Nutzung beziehungsweise Token-Erneuerung aufbewahrt. Serverseitige Sitzungsregeln, widerrufene Sitzungen oder gelöschte Browserdaten können eine frühere Neuanmeldung erfordern. Passwörter werden nicht in den App-Daten gespeichert. Abmelden betrifft nur die aktuelle App-Sitzung.
 
@@ -60,9 +60,9 @@ Die Auswertung bietet:
 
 ## Einstellungen und Sicherung
 
-Unter **Settings → Personalisierung** Startbereich, Farbschema, Schriftgröße, Darstellungsdichte sowie helles oder dunkles Design wählen. Einstellungen angemeldeter Profile werden zusammen mit den Trainingsdaten synchronisiert. Das Gastprofil verwendet getrennte lokale Einstellungen.
+Unter **Einstellungen → Darstellung** Startbereich, Farbschema, Schriftgröße, Darstellungsdichte sowie helles oder dunkles Design wählen. Einstellungen angemeldeter Profile werden zusammen mit den Trainingsdaten synchronisiert. Das Gastprofil verwendet getrennte lokale Einstellungen.
 
-Unter **Settings → Daten auf diesem Gerät** lassen sich Vorlagen, Katalog, Verlauf und Einstellungen als JSON exportieren oder importieren. Die Sicherung enthält keine Login-Passwörter. Trainingsentwürfe bleiben lokal auf dem jeweiligen Gerät.
+Unter **Einstellungen → Daten auf diesem Gerät** lassen sich Vorlagen, Katalog, Verlauf und Einstellungen als JSON exportieren oder importieren. Die Sicherung enthält keine Login-Passwörter. Trainingsentwürfe bleiben lokal auf dem jeweiligen Gerät.
 
 ## Supabase einrichten
 
@@ -91,3 +91,17 @@ Secret- und Service-Role-Keys gehören niemals ins Frontend oder ins ZIP. Das SQ
 | `supabase-setup.sql` | Tabellen und Zugriffsregeln |
 
 Bei App-Änderungen Versionsangaben in `app.js`, `service-worker.js` und den Dateiverweisen in `index.html` konsistent erhöhen. Das vollständige Auslieferungs-ZIP enthält die oben genannten Dateien und diese README direkt auf Hauptebene. Veröffentlichungen erfolgen durch den Betreiber.
+
+## Gemeinsame GrevingApp-Bedienung (Stand 11. Dezember 2026)
+
+Das Kontokästchen und der App-Name öffnen immer die Startseite der jeweiligen App. Der gewählte Startbereich wird beim Öffnen der App verwendet. Anmeldung und Kontoverwaltung sind unter Einstellungen > Konto erreichbar. Das Menü sitzt am Desktop links in der Kopfzeile und auf dem Smartphone als runder 56-Pixel-Button unten rechts.
+
+Die Einstellungen sind in Darstellung, Konto, app-spezifische Funktionen sowie Daten und App und Hilfe gegliedert. Unter Darstellung stehen Startbereich, Farbschema, Design (Hell/Dunkel), Schriftgröße und Darstellungsdichte. Mit Einstellungen übernehmen speichern.
+
+Das Farbschema wird unter dem eigenen Konto für alle fünf aktualisierten GrevingApps synchronisiert. Design, Schriftgröße, Dichte und Startbereich bleiben gerätespezifisch und nach Konto getrennt. Ohne Anmeldung bleiben die Einstellungen lokal. Eine offline gewählte Farbe wird zur späteren Übertragung vorgemerkt. Ein noch nicht aktualisierter App-Stand kann die neue gemeinsame Farbe noch nicht verwenden.
+
+Unter Konto lässt sich das eigene Passwort ändern: aktuelles Passwort, neues Passwort mit mindestens acht Zeichen und Wiederholung eingeben; mit Passwort speichern bestätigen. Weitere Kontoregeln prüft Supabase. Falls ein Code erforderlich ist, kann dieser im Formular angefordert und eingegeben werden. Das neue Passwort gilt für dasselbe Konto in allen GrevingApps; andere Apps können eine erneute Anmeldung verlangen. Rollen und Freigaben ändern sich dadurch nicht.
+
+Unter der Kopfzeile steht der Verbindungszustand: Nicht angemeldet, Noch nicht synchronisiert, Synchronisiert, Wird gespeichert / synchronisiert, Offline oder Synchronisierung fehlgeschlagen. Die Datenmodelle bleiben verschieden: Der Status ist keine Zusage, dass jede App alle Daten offline bearbeiten kann. Beachte den jeweils angezeigten Offline-Hinweis.
+
+Neue App-Versionen erscheinen als Banner unter der Kopfzeile. Jetzt aktualisieren übernimmt die Version, Später verschiebt sie. Offene Eingaben vorher speichern oder das Verwerfen bestätigen. Während einer Speicherung warten. Bestätigungsdialoge vor endgültigem Löschen und vorhandene Rückgängig-Funktionen bleiben erhalten. Nicht jede endgültige serverseitige Löschung kann wiederhergestellt werden.
