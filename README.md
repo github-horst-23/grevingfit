@@ -70,7 +70,7 @@ Die App enthält die konfigurierte Projekt-URL und einen öffentlichen Publishab
 
 1. [supabase-setup.sql](supabase-setup.sql) im Supabase SQL Editor ausführen. Das Skript kann erneut ausgeführt werden, um die enthaltenen Regeln einzurichten.
 2. E-Mail-Anmeldung aktivieren und die HTTPS-Adresse der App als Site URL konfigurieren.
-3. Die vier Familienkonten administrativ bereitstellen. Freigegebene E-Mail-Adressen müssen mit der Zuordnung in App und Datenbankregeln übereinstimmen.
+3. Die vier Familienkonten administrativ bereitstellen. Die freigegebenen E-Mail-Adressen stehen nur in den Datenbankregeln. Im SQL-Skript stehen Platzhalter, die vor dem Ausführen im SQL Editor zu ersetzen sind. Echte Adressen gehören nicht ins öffentliche Repository.
 4. Auf jedem Gerät mit dem jeweiligen Konto anmelden. Bei einer Datenauswahl prüfen, ob lokale Daten oder Cloud-Daten übernommen werden sollen.
 
 Für parallele Nutzung von GrevingFit, GrevingShop und mehreren Geräten darf **Single session per user** nicht aktiviert sein. Für die gewünschte 30-Tage-Anmeldung dürfen serverseitige Time-box- und Inactivity-Limits diese Frist nicht verkürzen. Diese Serverwerte werden von der App nicht gesetzt; die JWT-Laufzeit muss dafür nicht auf 30 Tage verlängert werden.

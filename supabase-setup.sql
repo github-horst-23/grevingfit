@@ -1,3 +1,18 @@
+-- VOR AUSFÜHRUNG: Im SQL Editor alle vier Platzhalter-Adressen (@example.invalid) überall durch die
+-- freigegebenen Kontoadressen in Kleinbuchstaben ersetzen. Echte Adressen nicht öffentlich hochladen.
+-- Ohne Ersetzung bricht das Skript hier ab, damit die bestehende Zugriffsregel erhalten bleibt.
+begin;
+do $$
+begin
+  if exists (
+    select 1 from unnest(array[
+      'carsten@example.invalid', 'kathrin@example.invalid', 'mathilda@example.invalid', 'mariette@example.invalid'
+    ]) as address where address like '%.invalid'
+  ) then
+    raise exception 'Bitte zuerst die Platzhalter-Adressen ersetzen.';
+  end if;
+end $$;
+
 -- Supabase SQL Editor: einmal ausführen, bei Bedarf erneut ausführbar.
 create table if not exists public.fitness_data (
   user_id uuid primary key references auth.users (id) on delete cascade,
@@ -46,10 +61,11 @@ create policy "Users can claim the profile matching their email"
   with check (
     auth.uid() = user_id
     and (
-      (display_name = 'Carsten' and lower(coalesce(auth.jwt() ->> 'email', '')) = 'grevingcarsten@gmail.com')
-      or (display_name = 'Kathrin' and lower(coalesce(auth.jwt() ->> 'email', '')) = 'grevingkathrin@gmail.com')
-      or (display_name = 'Mathilda' and lower(coalesce(auth.jwt() ->> 'email', '')) = 'mathildagreving@gmail.com')
-      or (display_name = 'Mariette' and lower(coalesce(auth.jwt() ->> 'email', '')) = 'mariettegreving@gmail.com')
+      (display_name = 'Carsten' and lower(coalesce(auth.jwt() ->> 'email', '')) = 'carsten@example.invalid')
+      or (display_name = 'Kathrin' and lower(coalesce(auth.jwt() ->> 'email', '')) = 'kathrin@example.invalid')
+      or (display_name = 'Mathilda' and lower(coalesce(auth.jwt() ->> 'email', '')) = 'mathilda@example.invalid')
+      or (display_name = 'Mariette' and lower(coalesce(auth.jwt() ->> 'email', '')) = 'mariette@example.invalid')
     )
   );
 
+commit;
