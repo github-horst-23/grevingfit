@@ -1,6 +1,6 @@
 # GrevingFit - Bedienungsanleitung
 
-Stand: 27. Dezember 2026. App-Version 90.
+Stand: 27. Dezember 2026. App-Version 91.
 
 Alle Funktionen für Smartphone und Webbrowser. Mit aktuellen Bedienungshinweisen und praktischen Beispielen.
 
