@@ -41,7 +41,7 @@ Ein Training aus einer Vorlage starten oder als freies Training zusammenstellen.
 - **Werte:** Gewicht mit Komma als Dezimaltrennzeichen; je Satz Wiederholungen oder Dauer erfassen. Zuletzt gespeicherte Satzwerte und die letzte Übungsnotiz dienen als Orientierung.
 - **Cardio:** Zwischen Sekunden und Minuten wechseln. Minuten erlauben Dezimalwerte wie `12,5`; beim Wechsel wird die Dauer umgerechnet. Zeiten werden intern in Sekunden gespeichert, damit Vergleiche konsistent bleiben. Trainingsziele können beispielsweise `20 Min.` lauten.
 - **Sätze abhaken:** Sind alle Sätze abgehakt, gilt die Übung als fertig. Wird ein Haken entfernt, ist sie wieder offen.
-- **Fertig:** Schließt eine Übung auch unvollständig ab, ohne weitere Sätze abzuhaken. Nur abgehakte Sätze gehen in den Verlauf ein.
+- **Fertig:** Hakt alle Sätze ab, deren Werte du in diesem Training eingetragen hast, und schließt die Übung auch unvollständig ab. Unveränderte Vorwerte vom letzten Mal zählen erst nach Nachfrage oder mit eigenem Haken. Nur abgehakte Sätze gehen in den Verlauf ein.
 - **Heute auslassen:** Kennzeichnet eine Übung als nicht durchgeführt. Sie zählt nicht zur Trainingsleistung und überschreibt keine früheren Satzwerte.
 - **Zwischenspeichern:** Sichert den Zwischenstand lokal auf diesem Gerät, damit das Training später fortgesetzt werden kann.
 
