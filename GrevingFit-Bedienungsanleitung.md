@@ -1,473 +1,331 @@
-# GrevingFit
-## Bedienungsanleitung
+# GrevingFit - Bedienungsanleitung
 
-**Alle Funktionen für Smartphone und Webbrowser**
+Stand: 27. Dezember 2026. App-Version 90.
 
-Für Carsten, Kathrin, Mathilda und Mariette.
-Stand: 17. Oktober 2026. Beschreibt den App-Stand mit Cache-Version v34.
+Alle Funktionen für Smartphone und Webbrowser. Mit aktuellen Bedienungshinweisen und praktischen Beispielen.
 
-GrevingFit verwaltet deine Trainingsvorlagen, deinen Übungskatalog und deine abgeschlossenen Einheiten. Du kannst spontan trainieren, Gewichte, Wiederholungen oder Sekunden erfassen, ein Training unterbrechen und deine Entwicklung auswerten. Optional gleichen sich abgeschlossene Trainings und Planungen über dein persönliches Konto mit anderen Geräten ab.
+## 01 - Start am Smartphone
 
-### Inhalt
+GrevingFit läuft im Browser und kann als App installiert werden. Nutze die veröffentlichte HTTPS-Adresse. Eine Vorschau mit **127.0.0.1** funktioniert nur auf dem Computer, auf dem sie gestartet wurde.
 
-| Kapitel | Seite |
-| --- | --- |
-| 01 - Start, Installation und erster Ablauf | 2 |
-| 02 - Navigation und Startseite „Heute“ | 3 |
-| 03 - Profile, Konto und Anmeldung | 4 |
-| 04 - Übungskatalog | 5 |
-| 05 - Einheiten und Vorlagen | 6 |
-| 06 - Ein Training aufzeichnen | 7 |
-| 07 - Freies Training und Zwischenspeichern | 8 |
-| 08 - Trainingsverlauf und Vorlagen aus der Historie | 9 |
-| 09 - Auswertung verstehen | 10 |
-| 10 - Cloud und mehrere Geräte | 11 |
-| 11 - Settings, Export und Import | 12 |
-| 12 - Musik und Spotify | 13 |
-| 13 - Offline-Nutzung, Updates und Datenablage | 14 |
-| 14 - Probleme lösen und Nachschlagen | 15 |
+### Installieren und beginnen
 
-> Die Bezeichnungen in Fettdruck entsprechen den Knöpfen oder Bereichen in der App. „Tippen“ gilt auf dem Computer entsprechend als „Klicken“.
+- Die GrevingFit-Adresse auf dem Smartphone öffnen. Im Browser die angebotene Funktion zum Installieren oder Hinzufügen zum Startbildschirm wählen.
 
-<!-- pagebreak -->
+- Unter **Einstellungen > Konto** anmelden, oder zunächst lokal als Gast beginnen.
 
-# 01 - Start und Installation
+- Eine Vorlage starten oder **Freies Training starten** wählen.
 
-### Die richtige App-Adresse öffnen
+- Satzwerte eintragen, ausgeführte Sätze abhaken und Übungen abschließen. Anschließend **Training speichern** wählen.
 
-Rufe die bereitgestellte GrevingFit-Webadresse auf. Auf dem Smartphone muss die App über eine HTTPS-Adresse erreichbar sein. Die lokale Vorschau mit **127.0.0.1** funktioniert nur auf dem Computer, auf dem der Vorschau-Server läuft. Diese Adresse führt auf dem Handy zum Handy selbst.
+Die Smartphone-Darstellung ist für schmale Bildschirme einschließlich des Samsung S24 FE ausgelegt. Über die Schriftgröße in den Einstellungen lässt sie sich weiter anpassen.
 
-GrevingFit kann direkt im Browser verwendet werden. Die Installation legt zusätzlich ein Appsymbol an und öffnet die App in einem eigenen Fenster. Ein App-Store-Download ist nicht nötig.
+> GrevingFit und GrevingShop haben getrennte App-IDs und können gleichzeitig installiert werden.
 
-### Samsung und andere Android-Smartphones
+## 02 - Navigation und Startseite
 
-1. Öffne die GrevingFit-Adresse in Chrome.
-2. Öffne das Dreipunkt-Menü des Browsers.
-3. Wähle je nach Browserfassung **Installieren**, **App installieren** oder **Installieren und Verknüpfung erstellen** und bestätige die Installation.
-4. Starte GrevingFit künftig über das Symbol auf deinem Smartphone.
+**Heute** zeigt deine Trainingszahlen, Vorlagen und die letzten drei Einheiten. Von hier startest du ein freies Training oder setzt einen gespeicherten Entwurf fort.
 
-Bietet GrevingFit oben einen zusätzlichen Knopf mit einem Pfeil nach unten an, kannst du auch diesen Installationsdialog verwenden. Er erscheint nur, wenn der Browser die Installation anbietet. Quelle: Google Chrome-Hilfe [1].
+- **Einheiten & Vorlagen:** Vorlagen verwalten und starten.
 
-### iPhone und Computer
+- **Übungskatalog:** persönliche Übungen und Trainingsziele.
 
-Auf dem iPhone öffnest du die App in Safari, verwendest das Teilen-Menü und wählst **Zum Home-Bildschirm**. Falls angeboten, aktiviere **Als Web-App öffnen** und bestätige **Hinzufügen**. Quelle: Apple [2]. Am Computer kannst du GrevingFit im Browser verwenden; eine Installation hängt vom Browser ab.
+- **Verlauf:** abgeschlossene Einheiten und ihre Details.
 
-### Dein erstes Training in fünf Schritten
+- **Auswertung:** Kennzahlen, Fortschritt, Kalender und Bestleistungen.
 
-1. Melde dich bei Bedarf über das **Fragezeichen** oben links mit deinem Profil an. Ohne Anmeldung kannst du lokal beginnen.
-2. Wähle auf **Heute** eine Vorlage und **Starten** oder **Freies Training starten**.
-3. Wähle bei einem freien Training über **+ Übung** die gewünschten Übungen.
-4. Trage je Satz das Gewicht und entweder Wiederholungen oder Sekunden ein.
-5. Tippe zum Abschluss auf **Training speichern**. Die Einheit erscheint im **Verlauf**.
+- **Einstellungen:** Konto, Darstellung und Sicherungen.
 
-> Nutze regelmäßig **Settings > Daten auf diesem Gerät > Sicherung exportieren**. Eine Installation allein ist keine Datensicherung.
+Auf dem Smartphone wechselst du die Bereiche über die Leiste am unteren Rand: **Heute, Einheiten, Übungen, Verlauf** und **Auswertung**. Auf größeren Bildschirmen stehen sie in der Kopfzeile. Das runde Kontozeichen oben rechts öffnet die **Einstellungen**. Die Anmeldung steht dort unter Konto; angemeldet erscheint die Initiale.
 
-<!-- pagebreak -->
+> Der farbige Punkt am Kontozeichen zeigt den Stand des Datenabgleichs. **Jetzt synchronisieren** und **App installieren** stehen unter **Einstellungen > App und Hilfe**. Das separate Update-Symbol betrifft neue App-Versionen.
 
-# 02 - Navigation und „Heute“
 
-### Die obere Leiste
+## 03 - Profile und Anmeldung
 
-| Bedienelement | Bedeutung und Aktion |
-| --- | --- |
-| Drei Balken links | Öffnet oder schließt das Hauptmenü. Ein Tipp außerhalb schließt es ebenfalls. Am Computer geht auch die Escape-Taste. |
-| Blaues Profilfeld | Ohne Anmeldung steht hier ein **?**; ein Tipp öffnet die Anmeldung. Angemeldet erscheint der Anfangsbuchstabe des Vornamens. Ein Tipp führt dann zur Startseite. |
-| Appname GrevingFit | Führt zur Startseite **Heute**. |
-| Synchronisierung: zwei Kreispfeile | Führt **Jetzt synchronisieren** aus. Ohne Anmeldung öffnet sich der Anmeldedialog. |
-| Kleiner grüner Haken am Sync-Knopf | Ein Cloud-Konto ist angemeldet. Das ist keine Bestätigung, dass gerade Internet besteht oder jede Änderung bereits übertragen wurde. |
-| Zahnrad rechts | Öffnet **Settings**. Der aktive Settings-Knopf erscheint pink. |
+Es gibt vier Familienprofile: **Carsten, Kathrin, Mathilda und Mariette**. Jedes Konto besitzt eigene Vorlagen, einen eigenen Katalog, Verlauf und Einstellungen.
 
-Das Hauptmenü enthält in dieser Reihenfolge **Heute**, **Einheiten & Vorlagen**, **Übungskatalog**, **Verlauf**, **Auswertung**, **Musik** und **Settings**. **Musik** steht direkt unter **Auswertung**.
+### Anmelden
 
-Die Symbole helfen bei der Orientierung: **Einheiten & Vorlagen** nutzt eine einfache Liste, **Übungskatalog** ein Buch, **Verlauf** eine ansteigende Linie und **Auswertung** eine Lupe. **Musik** ist am blauen Spotify-Logo erkennbar. **Settings** verwendet ein Zahnrad im gleichen Linienstil wie die übrigen Menü-Symbole.
+- Unter **Einstellungen > Konto** auf **Anmelden** tippen.
 
-### Die Startseite
+- Die freigegebene E-Mail-Adresse und das bestehende Kontopasswort eingeben.
 
-Die Karten zeigen die **Einheiten diese Woche**, **Trainings gesamt** und **Zuletzt trainiert**. Eine Woche beginnt am Montag. Auch manuell eingetragene Einheiten zählen als Training.
+- **Anmelden** wählen. Das Profil wird automatisch zugeordnet.
 
-Unter **Deine Vorlagen** erscheinen bis zu drei Vorlagen mit einem **Starten**-Knopf. **Alle Vorlagen** öffnet die vollständige Liste. **Freies Training starten** beginnt eine spontan zusammengestellte Einheit.
+Eine Registrierung ist in der App nicht vorgesehen. Bei der ersten Anmeldung gilt das in Supabase eingerichtete Initialpasswort. Fehlt ein Konto oder ist das Passwort unbekannt, muss die Kontoverwaltung dies klären.
 
-**Letzte Einheit** zeigt die zuletzt datierte Einheit mit Anzahl der Übungen und Arbeitssätze. **Verlauf ansehen** führt zu den Details im Trainingsverlauf. Mit dem kleinen **×** lässt sich diese Einheit nach Rückfrage löschen.
+GrevingFit und GrevingShop verwenden dieselben Konten. Ein Passwortwechsel in den Einstellungen gilt für dasselbe Konto in allen GrevingApps. Dafür aktuelles Passwort, neues Passwort mit mindestens acht Zeichen und Wiederholung eingeben.
 
-### Wenn ein Training offen ist
+> Die Sitzung wird lokal bis zu 30 Tage seit Nutzung oder Token-Erneuerung aufbewahrt. Serverregeln oder gelöschte Browserdaten können eine frühere Neuanmeldung auslösen.
 
-Eine zusätzliche Karte **Training zwischengespeichert** erscheint mit dem Trainingsnamen und der Anzahl der Übungen. **Fortsetzen** öffnet den Entwurf. Das **×** löscht ihn nach Bestätigung. Das abgeschlossene Training entsteht erst durch **Training speichern**.
 
-> Mehrere Personen können denselben Anfangsbuchstaben haben: Mathilda und Mariette erscheinen beide als **M**. Den vollständigen Profilnamen kontrollierst du in **Settings > Login & Cloud-Synchronisierung**.
+## 04 - Cloud und mehrere Geräte
 
-<!-- pagebreak -->
+Nach der Anmeldung synchronisiert GrevingFit die Daten des aktiven Profils mit Supabase. Melde dich auf weiteren Geräten mit demselben Konto an. Das Gastprofil bleibt eine getrennte lokale Ablage.
 
-# 03 - Profile und Benutzerkonto
+### Beim ersten Verbinden
 
-GrevingFit bietet die Profile **Carsten**, **Kathrin**, **Mathilda** und **Mariette**. Jedes Profil verwendet ein eigenes Konto und eine fest zugeordnete E-Mail-Adresse. Verwende die für deine Person hinterlegte Adresse. Die Supabase-Projektdaten sind bereits eingebaut und müssen nicht eingegeben werden.
+Bei einem neuen Profil bietet die App einen persönlichen Katalog mit eigenen Beispielkopien oder einen leeren Katalog an. Vorhandene Gastdaten werden nur nach ausdrücklicher Auswahl kopiert.
 
-### Ein Konto erstellen
+### Wenn zwei Datenstände vorhanden sind
 
-1. Tippe oben auf **?** oder öffne **Settings > Login & Cloud-Synchronisierung > Anmelden oder Konto erstellen**.
-2. Gib deine zugeordnete **E-Mail** und ein **Passwort** ein.
-3. Wähle im Dropdown **Profil** deinen Vornamen.
-4. Tippe auf **Konto erstellen**.
-5. Falls die App eine E-Mail-Bestätigung verlangt, öffne die Nachricht, bestätige deine Adresse und melde dich danach in GrevingFit an.
+Lies den Auswahldialog sorgfältig. Lokale Änderungen und neuere Cloud-Daten können voneinander abweichen. Wähle den gewünschten Stand; eine Auswahl kann den anderen Stand ersetzen. Sichere wichtige Daten vorher als JSON.
 
-Eine andere E-Mail-Profil-Kombination wird abgewiesen. Ein Profilname kann nur einem Konto zugeordnet sein. Die App hat keinen eigenen Knopf zum erneuten Versenden einer Bestätigungsmail oder für „Passwort vergessen“.
+- **Jetzt synchronisieren** in den Einstellungen erneut auslösen, wenn der Abgleich aussteht.
 
-### Anmelden und Profil wechseln
+- Bei fehlender Verbindung lokal weiterarbeiten und später den Abgleich prüfen.
 
-Öffne denselben Dialog, trage E-Mail und Passwort ein, wähle das passende Profil und tippe auf **Anmelden**. Prüfe danach den vollständigen Profilnamen in **Settings**. Bei der ersten Synchronisierung kann eine Auswahl zwischen lokalen Daten und Cloud-Daten erscheinen; Kapitel 10 erklärt die Entscheidung.
+- Ein laufender Trainingsentwurf bleibt auf diesem Gerät. Er wird nicht als geräteübergreifender Entwurf synchronisiert.
 
-Zum Wechsel auf einem gemeinsam genutzten Gerät meldest du dich zunächst unter **Settings > Login & Cloud-Synchronisierung > Abmelden** ab. Melde dich anschließend mit dem anderen Konto und Profil an. Die Trainingsdaten der vier Konten sind getrennt. Lokale Trainingsentwürfe werden ebenfalls nach Profil getrennt gespeichert.
+> Abmelden beendet nur die aktuelle App-Sitzung. Die Sitzungen anderer Geräte oder von GrevingShop werden dadurch nicht pauschal beendet.
 
-### Passwort ändern
+## 05 - Persönlicher Übungskatalog
 
-1. Öffne als angemeldeter Benutzer **Settings**.
-2. Klappe **Passwort ändern** auf.
-3. Gib das neue Passwort zweimal ein. Dieser Dialog verlangt mindestens acht Zeichen.
-4. Tippe auf **Passwort aktualisieren** und beachte die Statusmeldung.
+Der Katalog ist individuell für jedes Konto. Änderungen in deinem Profil verändern nicht die Kataloge der anderen Personen.
 
-### Abmelden
+- Über **Neue Katalogübung** oben im Katalog eine Übung anlegen.
 
-**Abmelden** beendet die Cloud-Anmeldung; der Profilknopf zeigt wieder **?**. Synchronisiere vorher abgeschlossene Änderungen oder exportiere eine Sicherung. Die App wechselt auf eine lokale Ausgangsansicht. Ein gespeicherter Entwurf des abgemeldeten Profils wird nach erneuter Anmeldung desselben Profils wieder zugänglich.
+- Name, Muskelgruppe, Satzanzahl und Ziel eintragen; anschließend speichern.
 
-<!-- pagebreak -->
+- Die Übung über den Bearbeiten-Knopf anpassen oder mit dem Entfernen-Knopf löschen.
 
-# 04 - Übungskatalog
+Zur Auswahl stehen **Beine, Rumpf, Rücken, Brust, Arme, Schultern, Cardio** und **Sonstige**. Laufband wird der Gruppe Cardio zugeordnet.
 
-Im **Übungskatalog** verwaltest du deinen persönlichen Übungsvorrat. Dort stehen auch die Werte aus der letzten gespeicherten Verwendung einer Übung.
+Ziele können Wiederholungen oder eine Dauer beschreiben, zum Beispiel **12**, **30 Sek.** oder **20 Min.**. Die tatsächlich ausgeführten Werte erfasst du im Training.
 
-### Neue Übung anlegen
+> Bei einer Umbenennung aktualisiert die App auch passende Namen in Vorlagen, Verlauf und laufendem Entwurf. Alte Aufzeichnungen können deshalb unter dem neuen Namen erscheinen.
 
-1. Scrolle zum Bereich **Eigene Übung hinzufügen** am Ende des Katalogs.
-2. Tippe auf **+ Neue Katalogübung**.
-3. Gib einen eindeutigen **Übungsnamen** ein.
-4. Wähle die **Muskelgruppe** aus dem Dropdown.
-5. Lege die Zahl der **Sätze** und das Trainingsziel im Feld **Wiederholungen** fest, zum Beispiel **8-12**. Für ein Zeitziel kannst du beispielsweise **30 Sek.** eintragen.
-6. Tippe auf **Im Katalog ablegen**.
 
-Das Ziel ist eine Vorgabe. Die tatsächlich erreichten Werte trägst du während des Trainings ein. Die Satzanzahl kann zwischen **1 und 20** liegen.
+## 06 - Einheiten und Vorlagen
 
-### Feste Muskelgruppen und Sortierung
+Über **Vorlage erstellen** legst du eine wiederverwendbare Einheit an. Mit **+ Übung** ergänzt du Katalogübungen. Mit **Einheit starten** beginnst du die Aufzeichnung.
 
-Zur Auswahl stehen **Beine, Rumpf, Rücken, Brust, Arme, Schultern und Sonstige**. Eigene zusätzliche Kategorien sind nicht vorgesehen. Die Gruppen werden alphabetisch angezeigt; **Sonstige** steht immer zuletzt. Innerhalb einer Gruppe sind die Übungen alphabetisch sortiert.
+### Kompakte Übungsdarstellung
 
-### Bearbeiten und löschen
+Der Übungsname nutzt die volle Breite und bis zu zwei Zeilen. Tippe den Namen an, um ihn vollständig aufzuklappen; erneutes Tippen klappt ihn wieder ein.
 
-Der **Stift** neben einer Übung öffnet die Bearbeitung. Du kannst Name, Muskelgruppe, Satzanzahl und Ziel ändern. Wenn du eine Katalogübung umbenennst, werden passende Namen auch in Vorlagen, Verlauf und einem vorhandenen Entwurf angepasst. Doppelte Katalognamen werden verhindert.
+Darunter stehen Satzangaben, Pfeile zum Verschieben und das **Drei-Punkte-Menü (...)**. Dieses enthält **Bearbeiten** und **Entfernen**. Antippen außerhalb schließt das Menü; am Computer funktioniert auch Escape.
 
-Das **×** entfernt die Übung nach Bestätigung aus dem Katalog. Bereits gespeicherte Trainings werden dadurch nicht gelöscht. Auch eine vorhandene Vorlage kann die Übung weiterhin enthalten; bei erneuter Verwendung kann sie wieder in den Katalog aufgenommen werden.
+- Mit den Pfeilen nach oben oder unten die Reihenfolge der Vorlage ändern.
 
-### „Zuletzt“ richtig lesen
+- Bearbeiten öffnet den vollständigen Namen und die Trainingsziele.
 
-Die Anzeige nennt die letzte gespeicherte Verwendung, die erfasste Satzanzahl, gegebenenfalls das höchste Gewicht sowie Wiederholungen oder Sekunden und das Datum. Laufende, noch nicht abgeschlossene Entwürfe verändern diese Historie nicht.
+- Entfernen verlangt eine Bestätigung. Danach ist unmittelbar **Rückgängig** möglich.
 
-Beim Speichern eines Trainings werden Katalogvorgaben teilweise aktualisiert: die Anzahl der erfassten Sätze und bei Wiederholungen deren erreichter Bereich. Eine Verwaltung der **Pause zwischen den Sätzen** ist nicht enthalten.
+> Nach dem Start kannst du Übungen ebenfalls umsortieren und weitere hinzufügen. Änderungen am laufenden Training bearbeiten dessen Entwurf; die ursprüngliche Vorlage bleibt dabei eigenständig.
 
-<!-- pagebreak -->
 
-# 05 - Einheiten und Vorlagen
+## 07 - Training aufzeichnen
 
-Eine Vorlage ist ein wiederverwendbarer Trainingsaufbau. Sie legt Übungen, Satzanzahl und Zielvorgaben fest. Eine Vorlage ist noch kein abgeschlossenes Training und hat keinen festen Wochentag.
+Beim Training ist immer eine Übung groß zu sehen. Die übrigen stehen darunter unter **Weitere Übungen** und öffnen sich mit einem Tipp. Die Striche oben zeigen, wie weit du bist. Kopfzeile und Leiste sind auf dem Smartphone währenddessen ausgeblendet; das **×** oben links führt zurück, der Zwischenstand bleibt erhalten.
 
-### Eine Vorlage erstellen
+Jeder Satz besteht aus **kg**, **Wdh.**, **Sek.** beziehungsweise **Min.** und einem Häkchen. Vorherige Satzwerte werden als Ausgangswerte angezeigt, sofern sie vorhanden sind.
 
-1. Öffne **Einheiten & Vorlagen**.
-2. Tippe auf **+ Vorlage erstellen**.
-3. Gib einen Namen ein, etwa **Oberkörper A**, und speichere ihn.
-4. Tippe in dieser Vorlage auf **+ Übung**.
-5. Wähle im Dropdown eine Übung. Die Einträge zeigen **Kategorie - Übungsname**.
-6. Kontrolliere **Übungsname**, **Sätze** und **Wiederholungen** und tippe auf **Zur Vorlage hinzufügen**.
-7. Wiederhole den Vorgang für weitere Übungen.
+- Gewicht mit Komma eingeben, zum Beispiel **12,5**. Ein Punkt ist im kg-Feld nicht erlaubt.
 
-Über **Eigene Übung** im Auswahlfeld kannst du eine Übung selbst eingeben. Eine bisher unbekannte Übung wird dabei mit der Kategorie **Sonstige** in den Katalog übernommen. Die Kategorie lässt sich anschließend im Katalog ändern.
+- Wiederholungen und Sekunden als ganze Zahlen ab 0 eintragen.
 
-### Vorlagen pflegen
+- Pro Satz entweder Wiederholungen oder eine Dauer verwenden.
 
-| Aktion | Bedienung |
-| --- | --- |
-| Vorlage umbenennen | Stift am Vorlagenkopf antippen, Namen ändern und speichern. |
-| Übung ändern | Stift an der betreffenden Übung antippen und Werte anpassen. |
-| Übung entfernen | Das × an der Übung antippen und bestätigen. |
-| Vorlage löschen | Das × am Vorlagenkopf antippen und bestätigen. Bereits gespeicherte Trainings bleiben erhalten. |
-| Training beginnen | **Einheit starten** in der Vorlage oder **Starten** auf der Startseite antippen. |
+- Nach dem ausgeführten Satz dessen Häkchen setzen, unten **Satz abhaken** tippen oder die Werte eintragen und am Ende **Fertig** tippen. Angezeigte Vorwerte allein gelten noch nicht als ausgeführt.
 
-Beim Start wird ein eigener Trainingsentwurf mit dem aktuellen Aufbau angelegt. Spätere Änderungen an der Vorlage verändern diesen bereits begonnenen Entwurf nicht automatisch. Änderungen an der Übungsliste oder Satzanzahl erledigst du bei einem Vorlagen-Training deshalb vor dem Start in der Vorlage. Im freien Training sind solche Änderungen auch während der Einheit möglich.
+Der Knopf am unteren Rand zeigt immer den nächsten Schritt: den nächsten Satz abhaken, zur nächsten offenen Übung wechseln oder am Ende das Training speichern.
 
-### Weitere Wege zur Vorlage
+Mit **Früher** und **Später** lässt sich die Reihenfolge ändern. Über **+ Übung hinzufügen** kannst du auch in einem Vorlagen-Training weitere Übungen auswählen. Sie werden oben eingefügt und gleich geöffnet; vorhandene Eingaben bleiben erhalten.
 
-Ein freies Training kann beim Abschluss über **Als Vorlage für später speichern** eine neue Vorlage erzeugen. Ein bereits abgeschlossenes Training kann im **Verlauf** aufgeklappt und über **Als Vorlage speichern** übernommen werden. Dabei werden Übungen und Satzanzahl übertragen; Ziele werden aus den vorhandenen Wiederholungs- oder Sekundenwerten abgeleitet.
+> Mit **+ Satz** und **− Satz** änderst du die Satzanzahl. Neue und freie Übungen lassen sich zusätzlich entfernen. Eine Übungsnotiz kann direkt an der Übung erfasst werden.
 
-<!-- pagebreak -->
 
-# 06 - Ein Training aufzeichnen
+## 08 - Sätze, Fertig und Auslassen
 
-Eine Einheit beginnt über eine Vorlage oder als freies Training. Jede Übung enthält Satzzeilen **S1, S2, S3 ...**. Die Spalten heißen **kg**, **Wdh.** und **Sek.**.
+### Die Häkchen erfassen die Leistung
 
-### Werte je Satz eingeben
+Sind alle Sätze einer Übung abgehakt, wird die Übung automatisch fertig. Entfernst du einen Haken, wird sie wieder offen. Nur abgehakte Sätze werden als ausgeführt gespeichert. Nach dem letzten Satz bleibt die Übung sichtbar, bis du unten **Weiter** tippst.
 
-| Feld | Eingabe |
-| --- | --- |
-| kg | Gewicht mit **Komma** als Dezimaltrennzeichen, zum Beispiel **12,5**. Punkte und Tausenderpunkte sind nicht erlaubt. Bis zu zwei Nachkommastellen sind möglich. |
-| Wdh. | Anzahl der Wiederholungen als nicht negative ganze Zahl, zum Beispiel **10**. |
-| Sek. | Dauer in Sekunden als nicht negative ganze Zahl, zum Beispiel **45**. |
+### Fertig übernimmt eingetragene Sätze
 
-Pro Satz verwendest du **entweder Wdh. oder Sek.** Wenn du einen Wert in das jeweils andere Feld einträgst, wird der bisherige Wert des anderen Feldes entfernt. Das Gewicht kann dazu erfasst werden. Für eine reine Körpergewichts- oder Halteübung kann **kg** leer bleiben.
+Der Knopf **Fertig** hakt alle Sätze ab, deren Werte du in diesem Training eingetragen oder geändert hast. Stehen in Sätzen nur die Werte vom letzten Mal und ist noch kein Satz abgehakt, fragt die App nach, ob du sie so ausgeführt hast. Einen bewusst entfernten Haken setzt Fertig nicht wieder.
 
-**Sek.** ist ein Eingabefeld für die erreichte Dauer. Die App startet damit keinen Countdown und misst die Zeit nicht selbst.
+Du kannst mit Fertig auch eine Übung nach beispielsweise zwei von drei Sätzen abschließen. Der Verlauf zeigt dann einen teilweisen Abschluss.
 
-### Vorbelegte Werte kontrollieren
+### Heute auslassen
 
-Die Satzfelder werden gegebenenfalls aus der letzten gespeicherten Verwendung derselben Übung vorgeschlagen. Vergleiche sie mit deiner heutigen Leistung. **Auch unverändert stehen gelassene Vorgaben werden beim Abschluss gespeichert.** Lösche Werte, die du heute nicht ausgeführt hast.
+**Heute auslassen** kennzeichnet die Übung als nicht durchgeführt. Ihre Eingaben bleiben während des Trainings zum Wiederaufnehmen erhalten. Ausgelassene Übungen zählen nicht zu Volumen, Satzleistung, Fortschritt oder ausgeführten Übungen.
 
-Vollständig leere Satzzeilen werden beim Speichern ausgelassen. Steht nur ein Gewicht oder nur eine Wiederholungs- beziehungsweise Sekundenangabe in einer Zeile, wird diese Zeile als erfasster Satz übernommen.
+### Training speichern
 
-### Notizen und Abschluss
+Gespeichert wird über **Speichern** oben rechts oder den Knopf am unteren Rand. Vor dem Speichern müssen alle Übungen entweder fertig oder ausgelassen sein; ist noch eine offen, springt die App dorthin. Abgehakte Sätze müssen gültige Werte enthalten. Anschließend wird die Einheit am aktuellen Speichertag protokolliert und eine Zusammenfassung mit Dauer, Volumen und neuen Bestleistungen angezeigt.
 
-Unter jeder Übung gibt es ein Feld **Notiz (optional)**. In **Notiz zur Einheit** kannst du etwas zum gesamten Training festhalten. Beide Arten von Notizen erscheinen später in den aufgeklappten Verlaufsdetails.
+> Ein Start vor Mitternacht und Speichern nach Mitternacht ordnet die Einheit dem neuen Speichertag zu. Die angezeigte Trainingsdauer kann auch Unterbrechungen enthalten.
 
-Mit **Training speichern** wird die Einheit abgeschlossen. Sie erhält das **Datum des Speicherns auf deinem Gerät**; eine Wochenplanung wird nicht verwendet. Danach öffnet sich der Verlauf und der lokale Trainingsentwurf wird entfernt.
+## 09 - Cardio in Minuten oder Sekunden
 
-> Beispiel für das Volumen: Ein Satz mit 12,5 kg und 10 Wiederholungen ergibt **125 kg Volumen**. Sekunden werden nicht als Wiederholungen gerechnet.
+Bei Übungen der Muskelgruppe **Cardio** gibt es eine Auswahl **Zeiteinheit**. Standardmäßig werden Minuten angeboten; du kannst jederzeit auf Sekunden wechseln.
 
-<!-- pagebreak -->
+- Für 12 Minuten und 30 Sekunden **12,5** in das Minutenfeld eingeben.
 
-# 07 - Frei trainieren und pausieren
+- Beim Wechsel zu Sekunden erscheint dafür **750**.
 
-### Ein freies Training zusammenstellen
+- Den Satz abhaken und die Übung fertigstellen. Die Zeit bleibt auch im gespeicherten Entwurf erhalten.
 
-1. Wähle **Heute > Freies Training starten** oder **Einheiten & Vorlagen > Freies Training**.
-2. Tippe auf **+ Übung** beziehungsweise **+ Übung hinzufügen**.
-3. Wähle eine Katalogübung oder **Eigene Übung**. Die Auswahl ist nach Kategorie und Übungsname sortiert, **Sonstige** steht am Ende.
-4. Kontrolliere Name, Satzanzahl und Ziel und tippe auf **Hinzufügen**.
-5. Die neue Übung wird **oben** vor den bisherigen Übungen eingefügt. Bereits eingegebene Werte der anderen Übungen bleiben erhalten.
+Intern rechnet die App Minuten in Sekunden um. Minuten-Eingaben werden auf ganze Sekunden gerundet. Im Verlauf und bei den letzten Werten werden Cardio-Zeiten ab einer Minute in Minuten angezeigt.
 
-An jedem Übungskopf kannst du mit **+** und **-** die Satzanzahl zwischen 1 und 20 verändern. Das **×** entfernt die ganze Übung nach Rückfrage. Beim Reduzieren der Sätze werden die ausgeblendeten Satzzeilen beim späteren Abschluss nicht mitgespeichert.
+Fortschrittskurven und Bestleistungen verwenden für Zeitvergleiche weiterhin Sekunden. Dadurch bleiben neue Minuten-Eingaben mit älteren Sekundenwerten vergleichbar.
+
+> Fehlt die Auswahl, prüfe im Übungskatalog die Muskelgruppe. Das Trainingsziel darf beispielsweise 20 Min. lauten; die tatsächliche Dauer wird erst über die Satzwerte erfasst.
+
+
+## 10 - Pausieren, Notizen und Vorschläge
 
 ### Zwischenspeichern und fortsetzen
 
-Freie Trainings und Trainings aus einer Vorlage werden während der Eingabe lokal als Entwurf gesichert. Das umfasst Satzwerte, Übungsnotizen, die Einheitsnotiz und bei freien Trainings auch die Vorlagenoption.
+**Zwischenspeichern** sichert den laufenden Entwurf lokal und führt zur Startseite. Dort kannst du das Training fortsetzen. Ein anderer Trainingsstart kann einen vorhandenen Entwurf ersetzen; lies die Rückfrage vor dem Bestätigen.
 
-**Zwischenspeichern** führt dich zur Startseite. Dort öffnet **Fortsetzen** den begonnenen Entwurf erneut. Nach dem Schließen und erneuten Öffnen der App ist er im selben Browser beziehungsweise Appspeicher wieder verfügbar. **Abbrechen** führt ebenfalls zur Startseite und lässt den Entwurf bestehen.
+Ein Entwurf gehört zum lokalen Profil und diesem Browser beziehungsweise Gerät. Er ist kein abgeschlossenes Training und erscheint noch nicht im Verlauf. Auch beim Abbrechen bleibt der Zwischenstand zum Fortsetzen erhalten.
 
-Es gibt jeweils einen aktuellen Entwurf pro Profil in dieser lokalen App-Ablage. Möchtest du ein anderes Training beginnen, kann die App fragen, ob der bestehende Entwurf ersetzt werden soll. Über das **×** an der Startseitenkarte kannst du ihn ausdrücklich löschen.
+### Notizen
 
-### Gleichzeitig als Vorlage sichern
+Die optionale Notiz an einer Übung wird mit dem Training gespeichert. Bei einem späteren Einsatz erscheint die zuletzt gespeicherte Übungsnotiz als Orientierung. Ein separates Notizfeld für die gesamte Einheit gibt es nicht.
 
-Aktiviere im freien Training **Als Vorlage für später speichern**. Daraufhin erscheint **Name der Vorlage**. Gib einen passenden Namen ein und schließe die Einheit mit **Training speichern** ab. Die neue Vorlage wird zusätzlich zum Verlaufseintrag angelegt. Der Name gehört zur Vorlage; der Verlaufseintrag des freien Trainings heißt weiterhin **Spontanes Training**.
+### Nächstes Ziel
 
-> Ein Trainingsentwurf liegt nur auf diesem Gerät. Er wird **weder über die Cloud synchronisiert noch in der JSON-Sicherung exportiert**. Schließe ein Training ab, bevor du es auf einem anderen Gerät weiterverwenden oder sichern möchtest.
+Automatische Vorschläge orientieren sich an den letzten Satzwerten und dem Trainingsziel. Mit **Übernehmen** werden vorgeschlagene Werte in die Sätze eingetragen und ihre Haken zurückgesetzt. Prüfe die Werte und hake erst tatsächlich ausgeführte Sätze ab.
 
-<!-- pagebreak -->
+> Vorschläge sind einfache Rechenhilfen aus Aufzeichnungen. Sie beurteilen weder Tagesform noch Trainingsqualität. Übernommene Werte können frei geändert werden.
 
-# 08 - Trainingsverlauf
+## 11 - Verlauf und Zusammenführen
 
-Im **Verlauf** stehen die abgeschlossenen Trainings nach Datum sortiert, die neuesten zuerst. Die Kopfzeile zeigt den Trainingsnamen, die Anzahl der Übungen, Arbeitssätze und gegebenenfalls das errechnete Volumen.
+Öffne **Verlauf** und tippe eine Einheit an. Die Details zeigen die Übungen, Satzwerte, Notizen sowie fertige, teilweise abgeschlossene und ausgelassene Übungen.
 
-### Details aufklappen
+### Eine Vorlage erstellen
 
-Tippe auf die Kopfzeile einer Einheit. Darunter erscheinen die Übungen mit ihren einzelnen Sätzen, Gewichten, Wiederholungen oder Sekunden sowie die Übungs- und Einheitsnotizen. Erneutes Antippen klappt die Einheit wieder zu.
+Über **Als Vorlage speichern** wird aus einem vergangenen Training eine neue Vorlage. Ausgelassene Übungen werden dabei nicht übernommen. Danach kannst du die neue Vorlage bearbeiten.
 
-Über die Filter am oberen Rand wählst du einen Trainingsnamen oder **Alle**. Auf dem Smartphone kannst du die Filterleiste seitlich verschieben, wenn nicht alle Namen gleichzeitig sichtbar sind.
+### Einheiten desselben Tages
 
-### Ein vergangenes Training als Vorlage speichern
+Sind an einem Tag mehrere Einheiten vorhanden, schlägt die App das Zusammenführen vor. Prüfe die angebotenen Einheiten und bestätige die Auswahl. So werden getrennte Aufzeichnungen in einem Verlaufseintrag zusammengefasst.
 
-1. Klappe die gewünschte Einheit auf.
-2. Tippe unten auf **Als Vorlage speichern**. Die Aktion wird bei Einheiten mit Übungen angeboten.
-3. Gib im Namensdialog einen Namen ein und bestätige ihn.
-4. Die Vorlage steht anschließend unter **Einheiten & Vorlagen** bereit.
+### Löschen und Rückgängig
 
-Die Übungsnamen und die Anzahl der gespeicherten Sätze werden übernommen. Enthalten die Sätze verschiedene Wiederholungszahlen, wird daraus ein Bereich; bei vorhandenen Zeitwerten kann ein Sekunden-Ziel entstehen. Die tatsächlichen Gewichte bleiben Teil der Historie und können beim nächsten Start als letzte Werte vorgeschlagen werden.
+**Einheit löschen** entfernt eine Einheit erst nach Bestätigung. Die Rückgängig-Aktion ist unmittelbar danach erreichbar. Nutze für eine dauerhafte Wiederherstellung eine vorher exportierte Sicherung.
 
-### Ein Training nachtragen
+> Ein manuell angelegter Verlaufseintrag ohne Satzdetails liefert keine Übungsleistung für Fortschrittskurven. Die Startseite zeigt die letzten drei gespeicherten Einheiten.
 
-**+ Einheit eintragen** legt eine einfache manuelle Einheit an. Wähle einen vorhandenen Trainingsnamen oder **Andere**, ein **Datum** und bei Bedarf eine **Notiz**. Bestätige mit **Eintragen**.
 
-Dieser Nachtrag dokumentiert eine Einheit ohne einzelne Übungen oder Satzwerte. Er erhöht die Trainingsanzahl und kann die Trainingsserie beeinflussen, liefert aber kein zusätzliches Trainingsvolumen oder Kraftmesswerte.
+## 12 - Auswertung und Übungsfortschritt
 
-### Löschen und Korrekturen
+Die Auswertung zeigt Einheiten und Volumen der letzten 30 Tage, Trainingsserie und erfasste Arbeitssätze. Das wöchentliche Trainingsvolumen wird für die letzten acht Wochen dargestellt.
 
-Im aufgeklappten Training entfernt **Einheit löschen** den gesamten Verlaufseintrag nach Bestätigung. Der Knopf ist pink mit weißer Schrift. Auf der Startseite kann auch das **×** neben der letzten Einheit löschen.
+**Volumen** bedeutet Gewicht mal Wiederholungen, aufsummiert über gespeicherte ausgeführte Sätze. Zeitwerte ohne Wiederholungen erzeugen kein gewichtsbezogenes Volumen.
 
-Ein nachträglicher Editor für einzelne Satzwerte ist in der aktuellen App nicht vorhanden. Prüfe deshalb die Werte vor dem Abschluss. Vor einem Löschen empfiehlt sich ein Export. Wird die Löschung synchronisiert, verschwindet der Eintrag auch aus dem Cloud-Datenbestand.
+### Eine Übung auswählen
 
-<!-- pagebreak -->
+Das Auswahlfeld listet Übungen nach **Muskelgruppe - Übungsname** alphabetisch auf. Auch neu angelegte Übungen können ausgewählt werden; eine Kurve erscheint erst nach gespeicherten Messwerten.
 
-# 09 - Auswertung verstehen
+Pro Einheit zählt der höchste Gewichtswert. Ohne Gewicht werden längste Dauer oder höchste Wiederholungszahl verwendet. Bei Gewichten liegen Achsenintervalle bei 2,5 kg oder einem Vielfachen davon.
 
-Die **Auswertung** wird aus abgeschlossenen Verlaufseinträgen berechnet. Ein offener Entwurf fließt noch nicht ein. Die Kennzahlen verwenden unterschiedliche Zeiträume:
+> Ein einzelner Messpunkt liefert noch keine prozentuale Veränderung. Diagramme vergleichen aufgezeichnete Werte; Gerätewechsel oder unterschiedliche Ausführung können den Vergleich beeinflussen.
 
-| Kennzahl | Berechnung |
+
+## 13 - Fortschritt nach Muskelgruppen
+
+Dieser Bereich zeigt zunächst nur **Muskelgruppe und prozentuale Veränderung**. Tippe eine Gruppe an, um Kurve und Übungsdetails aufzuklappen.
+
+- Zeitraum wählen: **8 Wochen**, **6 Monate** oder **Gesamt**.
+
+- Eine Gruppe öffnen und die beteiligten Übungen mit ihren Messwerten prüfen.
+
+- Über den Übungsnamen direkt zum Einzelverlauf wechseln.
+
+Der erste Messwert einer Übung im gewählten Zeitraum entspricht 0 Prozent. Die Gruppenlinie mittelt die relativen Veränderungen vergleichbarer Übungen gleichgewichtet. Für einen Vergleich werden Messungen an mindestens zwei Tagen benötigt.
+
+Zwischen Messungen bleibt der letzte Stand bestehen. Ein Tag ohne Messung wird nicht als Leistungseinbruch bewertet. Ausgelassene Übungen zählen nicht. Die Gruppenzuordnung richtet sich nach dem aktuellen Katalog.
+
+> Mehr Gewicht, Dauer oder Wiederholungen bezeichnet eine Veränderung deiner Aufzeichnungen und ist keine pauschale Bewertung der Trainingsqualität. Die Berechnung ist auch in der App aufklappbar erläutert.
+
+
+## 14 - Kalender und Bestleistungen
+
+### Monatskalender
+
+Mit den Pfeilen wechselst du den Monat; **Heute** führt zum aktuellen Monat zurück. Die Zahl über dem Kalender nennt die ausgeführten Übungen des ausgewählten Monats.
+
+Die Farbe eines Trainingstags richtet sich nach seiner Übungsanzahl. Referenz ist der Tag mit den meisten ausgeführten Übungen in der **gesamten Historie**, nicht nur im ausgewählten Monat. Dieselbe Anzahl hat deshalb über Monate dieselbe Farbintensität.
+
+Mehrere Einheiten eines Tages werden addiert. Ausgelassene Übungen zählen nicht. Wird später ein neuer Tageshöchstwert gespeichert, passt sich die gemeinsame Farbskala an.
+
+### Persönliche Bestleistungen
+
+Bestleistungen sind nach Muskelgruppen eingeklappt. Öffne eine Gruppe, um die höchsten gespeicherten Gewichte, Wiederholungszahlen und Zeitwerte je Übung zu sehen. Zeitvergleiche verwenden Sekunden.
+
+> Die Kalenderfarbe verwendet Übungsanzahlen, nicht bewegte Kilogramm oder die Zahl der Einheiten. Sie misst keine medizinische oder sportwissenschaftliche Trainingsintensität.
+
+
+## 15 - Einstellungen und Darstellung
+
+Unter **Einstellungen** passt du die App an das verwendete Profil an. Das Farbschema wird mit deinem Konto abgeglichen; Design, Schriftgröße, Dichte und Startbereich bleiben auf diesem Gerät.
+
+- **Startbereich:** Heute, Vorlagen, Katalog, Verlauf oder Auswertung.
+
+- **Farbschema:** Hauptfarbe, Akzent, Hintergründe und Flächen gemeinsam ändern.
+
+- **Schriftgröße:** Standard oder größer.
+
+- **Darstellungsdichte:** komfortabel oder kompakt.
+
+- **Helles/dunkles Design:** im Feld Design auswählen.
+
+Verfügbare Farbschemata: **Energy, Lavender, Lagoon, Apricot, Verdelia, Noctara, Iriselle, Maréa und Rosavelle**. Mit **Einstellungen übernehmen** speichern.
+
+> Gast-Einstellungen bleiben von angemeldeten Profilen getrennt. Auf gemeinsam verwendeten Geräten vor Änderungen prüfen, welches Profil aktiv ist.
+
+
+## 16 - Sicherung, Offline und Updates
+
+### Sicherungen
+
+Unter **Einstellungen - Daten auf diesem Gerät** eine JSON-Sicherung exportieren. Sie enthält Vorlagen, Katalog, Verlauf und Einstellungen des aktuellen Datenstands, jedoch keine Login-Passwörter oder Auth-Sitzung. Laufende Entwürfe sind nicht Bestandteil dieses Exports.
+
+Ein Import ersetzt die aktuellen Trainingsdaten nach Rückfrage. Vorher im richtigen Profil anmelden und eine eigene Sicherung anlegen. Auf angemeldeten Geräten kann der importierte Stand anschließend synchronisiert werden.
+
+### Offline
+
+Nach dem ersten erfolgreichen Laden kann die installierte App gespeicherte Dateien und lokale Daten verwenden. Anmeldung, Passwortwechsel und Cloud-Abgleich benötigen eine Verbindung. Browserdaten nicht löschen, solange wichtige Daten nur lokal vorliegen.
+
+### App aktualisieren
+
+Der Hinweis bietet **Jetzt aktualisieren** und **Später**. Das Update-Symbol im Kopfbereich öffnet einen verschobenen Hinweis erneut. Eine neue Fassung wird erst nach Bestätigung aktiviert.
+
+> Vor dem Aktualisieren laufende Trainings zwischenspeichern und offene Bearbeitungen schließen. Daten-Synchronisierung und App-Update sind zwei getrennte Vorgänge.
+
+
+## 17 - Hilfe und schnelles Nachschlagen
+
+| Situation | Was du tun kannst |
 | --- | --- |
-| Einheiten - 30 Tage | Einträge von heute und den vorherigen 29 Kalendertagen. Darunter steht die gesamte Anzahl. |
-| Volumen - 30 Tage | Summe aus Gewicht mal Wiederholungen je erfasstem Satz in diesem Zeitraum. Zeitwerte liefern kein Wiederholungsvolumen. |
-| Trainingsserie | Anzahl aufeinanderfolgender Wochen mit wenigstens einer Einheit. Wochen beginnen montags. Wenn die laufende Woche noch leer ist, wird die Serie der Vorwoche weiterhin angezeigt. |
-| Arbeitssätze | Alle Satzzeilen im gesamten Verlauf, die mindestens einen erfassten Wert enthalten. |
+| Anmeldung klappt nicht | Freigegebene E-Mail und bestehendes Passwort prüfen. Keine Registrierung in der App. Bei unbekanntem Passwort Kontoverwaltung kontaktieren. |
+| Profil oder Katalog wirkt falsch | Aktives Profil und genaue App-Adresse prüfen. Daten und Sitzungen sind an Browser und Webadresse gebunden. |
+| Eine Übung fehlt im Fortschritt | Katalog und Auswahl prüfen. Für eine Kurve ausgeführte Sätze abhaken und das Training speichern. |
+| Minuten-Auswahl fehlt | Im Katalog prüfen, ob die Übung der Muskelgruppe Cardio zugeordnet ist. |
+| Fertig zeigt nicht alle Sätze | Fertig übernimmt eingetragene Sätze. Unveränderte Werte vom letzten Mal zählen nur mit Haken oder nach Bestätigung. |
+| Cloud-Daten widersprechen lokalen Daten | Vor einer Auswahl lokal sichern und prüfen, welcher Stand übernommen werden soll. |
+| App-Update ist gesperrt | Training zwischenspeichern oder offene Bearbeitung schließen; anschließend erneut aktualisieren. |
+| Name ist abgeschnitten | Übungsname antippen. Das Drei-Punkte-Menü öffnet Bearbeiten und Entfernen. |
 
-### Wochenvolumen
 
-Das Balkendiagramm **Trainingsvolumen** zeigt die aktuelle Kalenderwoche und die sieben vorherigen Wochen. Die Beschriftung „k“ bedeutet Tausend: **2,5k** entspricht **2.500 kg Volumen**. Werte unter 1.000 kg werden ohne „k“ angezeigt. Ein höherer Balken kann durch mehr Gewicht, mehr Wiederholungen oder mehr Sätze entstehen.
+<!-- page -->
 
-Auf dem Smartphone passen die Diagramme vollständig in ihre Karten. Die Wochen werden dort kompakt als Datum dargestellt, zum Beispiel **12.10.**; dieser Wert bezeichnet den Wochenbeginn. Die Zahlen über den gefüllten Balken zeigen das Volumen.
+## Gemeinsame GrevingApp-Bedienung (Stand 27. Dezember 2026)
 
-### Fortschritt pro Übung
+Der App-Name öffnet die Startseite. Der gewählte Startbereich wird beim Öffnen der App verwendet. Das runde Kontozeichen oben rechts öffnet die Einstellungen mit Konto, Abgleich, Installation und Hilfe; sein farbiger Punkt zeigt den Stand der Synchronisierung. Die Bereiche der App liegen auf dem Smartphone in einer Leiste am unteren Rand, am Desktop in der Kopfzeile. GrevingBudgets hat nur einen Bereich und deshalb keine Leiste.
 
-Wähle eine Übung im Dropdown **Übungsfortschritt**. Die App verwendet für den Verlauf eine einheitliche Messgröße:
+Die Einstellungen sind in Darstellung, Konto, app-spezifische Funktionen sowie Daten und App und Hilfe gegliedert. Unter Darstellung stehen Startbereich, Farbschema, Design (Hell/Dunkel), Schriftgröße und Darstellungsdichte. Mit Einstellungen übernehmen speichern.
 
-1. Gibt es Gewichtswerte, zeigt sie je Einheit das höchste Gewicht in **kg**. Einheiten dieser Übung ohne Gewichtswert werden in dieser Kurve ausgelassen.
-2. Gibt es keine Gewichtswerte, aber Sekundenangaben, zeigt sie die längste Dauer je Einheit.
-3. Gibt es auch keine Sekundenangaben, zeigt sie die höchste Wiederholungszahl je Einheit.
+Das Farbschema wird unter dem eigenen Konto für alle vier GrevingApps synchronisiert. Design, Schriftgröße, Dichte und Startbereich bleiben gerätespezifisch und nach Konto getrennt. Ohne Anmeldung bleiben die Einstellungen lokal. Eine offline gewählte Farbe wird zur späteren Übertragung vorgemerkt. Ein noch nicht aktualisierter App-Stand kann die neue gemeinsame Farbe noch nicht verwenden.
 
-Unter dem Diagramm stehen der **Bestwert**, der **letzte Eintrag** und die prozentuale **Veränderung seit dem ersten Messwert**. Für einen Vergleich werden mindestens zwei Messwerte benötigt. Die Veränderung vergleicht den ersten mit dem letzten Wert, nicht den ersten mit dem Bestwert. Weniger Gewicht kann bewusstes Training sein und ist nicht automatisch ein Leistungsrückgang.
+Unter Konto lässt sich das eigene Passwort ändern: aktuelles Passwort, neues Passwort mit mindestens acht Zeichen und Wiederholung eingeben; mit Passwort speichern bestätigen. Weitere Kontoregeln prüft Supabase. Falls ein Code erforderlich ist, kann dieser im Formular angefordert und eingegeben werden. Das neue Passwort gilt für dasselbe Konto in allen GrevingApps; andere Apps können eine erneute Anmeldung verlangen. Rollen und Freigaben ändern sich dadurch nicht.
 
-### Weitere Übersichten
+Der Verbindungszustand steht unter Einstellungen > App und Hilfe und, sobald etwas zu beachten ist, auch unter der Kopfzeile: Nicht angemeldet, Noch nicht synchronisiert, Synchronisiert, Wird gespeichert / synchronisiert, Offline oder Synchronisierung fehlgeschlagen. Die Datenmodelle bleiben verschieden: Der Status ist keine Zusage, dass jede App alle Daten offline bearbeiten kann. Beachte den jeweils angezeigten Offline-Hinweis.
 
-**Trainierte Muskelgruppen** zählt Arbeitssätze im gesamten Verlauf nach der aktuellen Katalogzuordnung. Nicht zugeordnete Übungen zählen zu **Sonstige**. Das ist eine Verteilung deiner Aufzeichnungen, keine Analyse der Trainingsqualität. **Zuletzt trainiert** zeigt die letzten fünf Einheiten mit Datum, Übungen und Volumen; **Zum Verlauf** führt zu den Details.
-
-<!-- pagebreak -->
-
-# 10 - Cloud und mehrere Geräte
-
-Die Cloud verwendet das bereits konfigurierte Supabase-Projekt. Jedes der vier Profile besitzt dort einen eigenen Datenbestand. Damit kannst du etwa Vorlagen am Computer bearbeiten und sie später auf deinem Smartphone abrufen.
-
-### Geräte verbinden
-
-1. Öffne auf beiden Geräten dieselbe bereitgestellte GrevingFit-Webadresse.
-2. Melde dich auf beiden Geräten mit **demselben Profilkonto** an.
-3. Tippe bei Bedarf auf die **Kreispfeile** oben oder auf **Settings > Jetzt synchronisieren**.
-4. Wähle bei einer Versionsauswahl den Datenbestand, den du behalten möchtest.
-
-Bei einem neuen Profil kann die App **Mit Beispiel-Vorlagen starten** oder **Aktuelle lokale Daten übernehmen** anbieten. Übernimm lokale Daten nur, wenn sie zu genau diesem Profil gehören.
-
-### Automatischer Abgleich
-
-Nach lokalen Änderungen wartet die App kurz und versucht, sie automatisch zu übertragen, sofern die Cloud-Synchronisierung bereit ist. Während die App sichtbar und angemeldet ist, prüft sie ungefähr **alle fünf Sekunden**, ob neuere Cloud-Daten vorhanden sind. Zusätzlich wird beim Zurückkehren in die App oder beim Wiederherstellen der Internetverbindung ein Abgleich angestoßen.
-
-Ein bereits offener Eingabedialog wird durch die Hintergrundprüfung nicht ersetzt. Eine neue Auswahl kann erscheinen, sobald der Dialog geschlossen und erneut geprüft wird.
-
-### Die drei Auswahlmöglichkeiten
-
-| Auswahl | Wirkung |
-| --- | --- |
-| Cloud-Daten auf dieses Gerät laden | Der lokale Bestand an Vorlagen, Katalog und abgeschlossenen Einheiten wird durch den Cloud-Bestand ersetzt. Der laufende lokale Trainingsentwurf bleibt bestehen. |
-| Lokale Daten in die Cloud übernehmen | Der lokale Bestand wird als neuer Cloud-Stand gespeichert. Das kann Änderungen verdrängen, die nur auf dem anderen Gerät vorhanden sind. |
-| Später entscheiden | Die Versionsentscheidung wird vertagt. Der automatische Schreibabgleich bleibt zunächst pausiert. Starte die Entscheidung später über **Jetzt synchronisieren** erneut. |
-
-> Der Abgleich führt zwei unabhängig bearbeitete Datenbestände **nicht automatisch zusammen**. Bei unterschiedlichen Änderungen auf zwei Geräten sichere zuerst beide Bestände per Export. Arbeite möglichst abwechselnd und synchronisiere, bevor du am anderen Gerät weiterarbeitest.
-
-Ein grüner Haken zeigt die Anmeldung an. Übertragungserfolg und Fehler erkennst du an den Meldungen der App. Laufende Entwürfe, Anzeigeeinstellungen und Spotify-Zugangsdaten werden nicht mit den Trainingsdaten synchronisiert.
-
-<!-- pagebreak -->
-
-# 11 - Settings, Export und Import
-
-Das **Zahnrad** oder **Menü > Settings** öffnet alle Einstellungen. Oben steht **Darstellung**: **Dunkles Design aktivieren** beziehungsweise **Helles Design aktivieren** wechselt das Farbschema. Die Wahl wird im aktuellen Browser gespeichert.
-
-Darunter verwaltest du **Login & Cloud-Synchronisierung**, das aufklappbare **Passwort ändern**, **Spotify Client ID** und **Daten auf diesem Gerät**.
-
-### Sicherung exportieren
-
-1. Öffne **Settings > Daten auf diesem Gerät**.
-2. Tippe auf **Sicherung exportieren**.
-3. Der Browser lädt eine Datei wie **grevingfit-backup-2026-10-17.json** herunter. Den Speicherort und einen gegebenenfalls erscheinenden Speicherdialog bestimmt der Browser.
-4. Unter Android findest du die Datei üblicherweise über **Eigene Dateien > Downloads**. Auf dem Computer prüfst du den Download-Ordner.
-
-Die Datei kann auf ein anderes Gerät übertragen und dort importiert werden. Sie ist lesbares JSON und sollte wie andere persönliche Trainingsdaten aufbewahrt werden.
-
-### Was wird gesichert?
-
-| Enthalten in Cloud und JSON-Export | Bleibt im lokalen Browser oder Konto |
-| --- | --- |
-| Trainingsvorlagen und Übungsaufbau | Laufender Trainingsentwurf |
-| Übungskatalog und Muskelgruppen | Hell-/Dunkel-Auswahl |
-| Abgeschlossene Einheiten mit Satzwerten und Notizen | Spotify Client ID und Spotify-Anmeldetoken |
-| Gespeicherter Spotify-Link | Cloud-Anmeldesitzung und Passwörter |
-
-### Eine Sicherung importieren
-
-Tippe auf **Sicherung importieren**, wähle eine passende JSON-Datei und bestätige das Ersetzen der vorhandenen Daten. Die App akzeptiert GrevingFit-Backups, kompatible ältere CarstenFit-Backups und passende Rohdaten im App-Format. Ungültige Strukturen werden abgewiesen.
-
-Der Import **ersetzt** Vorlagen, Katalog und Verlauf; er hängt die Daten nicht an. Exportiere den bisherigen Stand vorher. Ein separat gespeicherter Trainingsentwurf wird dadurch nicht aus der Datei wiederhergestellt. Bei aktiver Cloud-Synchronisierung kann der importierte Bestand auch übertragen werden oder einen Versionsdialog auslösen.
-
-<!-- pagebreak -->
-
-# 12 - Musik und Spotify
-
-Die Musikseite bietet Spotify-Suche, einen Player, Titelinformationen und einen gespeicherten Spotify-Link. Für vollständige Titel im eingebauten Player brauchst du ein **Spotify-Premiumkonto**, Internet und einen unterstützten Browser. Hintergrundwiedergabe und automatischer Start hängen zusätzlich vom Gerät und Browser ab. Quelle: Spotify [3].
-
-### Spotify einmalig einrichten
-
-1. Verwende eine passende App-Konfiguration im **Spotify Developer Dashboard**. Die aktuelle Zugangserlaubnis für dein Spotify-Konto muss dort gegeben sein.
-2. Öffne **GrevingFit > Settings > Spotify**.
-3. Trage die zugehörige **Spotify Client ID** ein und tippe auf **Client ID speichern**. Ein Client Secret gehört nicht in dieses Feld.
-4. Übernimm die in GrevingFit angezeigte **Redirect URI** exakt in die Spotify-Konfiguration, einschließlich des App-Pfads. Sie enthält keine Menüroute mit **#**.
-5. Öffne **Musik** beziehungsweise **Musik öffnen** und tippe auf **Mit Spotify verbinden**. Bestätige die Spotify-Anmeldung und kehre zur App zurück.
-
-Für veröffentlichte Apps verwendet Spotify HTTPS-Weiterleitungen; lokale Loopback-Adressen haben eigene Regeln. Nutze immer genau die angezeigte Adresse. Quelle: Spotify [4].
-
-### Titel und Playlists suchen
-
-Gib unter **Musik für dein Training finden** einen Titel, Künstler oder Playlist-Namen ein und tippe auf **Suchen**. Die Ergebnisse enthalten Cover und Spotify-Verweise. **Abspielen** an einem Ergebnis startet diese Auswahl. **+** speichert sie für den schnellen nächsten Aufruf.
-
-Unter **Gespeicherte Auswahl** kannst du auch einen Spotify-Weblink einfügen, mit **Spotify-Link speichern** ablegen und **Abspielen** wählen. **In Spotify öffnen** öffnet den Originalinhalt außerhalb des GrevingFit-Players. Für die integrierte Suche werden Tracks und Playlists angeboten; die Wiedergabe anderer verlinkter Inhaltstypen ist nicht durchgehend verfügbar.
-
-### Den Player bedienen
-
-**Aktuelle Wiedergabe** zeigt Cover, Titel und Künstler. Nutze **Vorheriger Titel**, **Wiedergabe/Pause**, **Nächster Titel** und den Positionsregler zum Springen im Titel. Die Lautstärke regelst du am Smartphone oder Computer.
-
-Zeigt die App **Player verbinden**, ist bereits ein Spotify-Token gespeichert; ein Tipp verbindet das Wiedergabegerät. Bei „Player wird verbunden“ warte kurz und tippe nochmals auf Wiedergabe. Ein eigener Musik-Download oder eine Offline-Spotify-Wiedergabe ist nicht eingebaut. Spotify-Verbindungen werden pro GrevingFit-Profil auf dem jeweiligen Gerät abgelegt.
-
-<!-- pagebreak -->
-
-# 13 - Offline, Updates und Datenablage
-
-### Im Fitnessstudio ohne Internet
-
-Öffne GrevingFit vor dem ersten Offline-Einsatz einmal online vollständig. Die PWA speichert ihre eigenen App-Dateien für weitere Aufrufe. Mit den bereits lokal vorhandenen Daten kannst du Vorlagen und den Katalog nutzen, Trainingseingaben machen, Entwürfe speichern und abgeschlossene Einheiten betrachten.
-
-Cloud-Abgleich, eine neue Kontoanmeldung und Spotify benötigen Internet. Lokale Änderungen bleiben bei Übertragungsfehlern erhalten. Wenn du wieder online bist, öffne die App und kontrolliere den Abgleich beziehungsweise tippe auf **Jetzt synchronisieren**.
-
-### Neue App-Versionen
-
-Die App prüft beim Laden auf aktualisierte App-Dateien. Ist eine neue Version bereit, erscheint die Frage: **„Eine neue Version der App ist verfügbar. Jetzt aktualisieren?“**
-
-Mit Bestätigung wird die neue Version aktiviert und die Seite neu geladen. Lehnst du zunächst ab, bleibt die bisherige Version geöffnet; eine wartende Version kann bei einem späteren Aufruf erneut angeboten werden. Ein Trainingsentwurf wird lokal gespeichert, dennoch ist **Zwischenspeichern** vor einem bewussten Wechsel sinnvoll. Ein Update ändert nicht automatisch deine gespeicherten Trainings.
-
-### Wo deine Daten liegen
-
-- **Auf diesem Gerät:** GrevingFit verwendet den Speicher des Browsers beziehungsweise der installierten Web-App. Ein Entwurf gehört zu dieser lokalen Ablage und zum Profil.
-- **In der Cloud:** Bei Anmeldung und erfolgreichem Abgleich liegen Vorlagen, Katalog, abgeschlossene Trainings und gespeicherter Spotify-Link zusätzlich im Profilkonto.
-- **Als Datei:** Ein Export legt eine unabhängige JSON-Sicherung am Download-Speicherort ab.
-
-Ein anderer Browser, eine andere Webadresse oder ein anderes Gerät kann einen eigenen lokalen Speicher haben. Melde dich für gemeinsame abgeschlossene Daten mit demselben Konto an oder importiere eine Sicherung. Inkognito- und Privatfenster sind für eine dauerhafte lokale Trainingsablage ungeeignet. Beim Löschen von Website-Daten kann auch der lokale Trainingsentwurf verloren gehen.
-
-### Praktischer Ablauf
-
-Vor dem Training: richtiges Profil kontrollieren und synchronisieren. Währenddessen: die vorgeschlagenen Werte mit deiner heutigen Leistung abgleichen. Bei einer Unterbrechung: **Zwischenspeichern**. Am Ende: **Training speichern**, Übertragungsmeldung beachten und regelmäßig einen Export erstellen.
-
-<!-- pagebreak -->
-
-# 14 - Probleme lösen
-
-| Problem | Was du prüfen kannst |
-| --- | --- |
-| Die Anmeldung wird abgelehnt. | Passen Profil und freigegebene E-Mail zusammen? Besteht das Konto bereits und wurde eine eventuell verlangte E-Mail bestätigt? Für ein neues Konto zuerst **Konto erstellen** verwenden. |
-| Die Bestätigungsmail fehlt. | Spamordner und eingegebene Adresse prüfen. Die App bietet kein erneutes Versenden an; die Kontoverwaltung muss gegebenenfalls in Supabase geprüft werden. |
-| Auf dem anderen Gerät fehlen Daten. | Gleiche App-Adresse und dasselbe Profil verwenden. Auf beiden Geräten **Jetzt synchronisieren** wählen. Offene Entwürfe werden nicht übertragen. |
-| Neuere Cloud-Daten werden gemeldet. | Vor dem Überschreiben sichern. Dann ausdrücklich den gewünschten Gesamtbestand wählen; es gibt keine automatische Zusammenführung. |
-| Die Trainingswerte sind bereits ausgefüllt. | Das sind Vorschläge der letzten Verwendung. Anpassen oder löschen; unveränderte Werte werden beim Abschluss übernommen. |
-| Ein Training ist nicht im Verlauf. | Wurde **Training speichern** benutzt? **Zwischenspeichern** erzeugt nur einen lokalen Entwurf. Auf **Heute** nach **Fortsetzen** suchen. |
-| Das Gewicht akzeptiert keinen Punkt. | Dezimalkomma verwenden: **12,5**. Keine Tausenderpunkte eingeben. |
-| Die Auswertung bleibt leer. | Einheiten abschließen und Satzwerte erfassen. Manuelle Nachträge ohne Übungen erzeugen keine Kraft- oder Volumenwerte. |
-| Spotify startet nicht oder spielt nur Vorschauen. | Im eingebauten Player mit Premium verbinden, Client ID und Redirect URI prüfen. Eine Vorschau oder ein externer Embed-Player ist nicht die vollständige SDK-Wiedergabe. Auf die Statusmeldung achten. |
-| Der Handy-Aufruf über 127.0.0.1 geht nicht. | Diese Adresse ist gerätelokal. Die bereitgestellte HTTPS-Webadresse verwenden. |
-| Der Import wird abgelehnt. | Eine vollständige, unveränderte JSON-Sicherung der App wählen. Tabellen-, CSV- oder PDF-Dateien sind keine importierbaren Sicherungen. |
-
-### Offizielle Hilfen und Gültigkeit
-
-Die App-Bedienung wurde mit dem lokalen GrevingFit-Code (Stand v34) abgeglichen. Externe Browsermenüs und Spotify-Zugangsbedingungen können sich ändern. Geprüfte Hilfen vom 17. Oktober 2026:
-
-[1] [Google: Web-Apps auf Android installieren](https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&hl=de)
-
-[2] [Apple: Website in Safari zur iPhone-App machen](https://support.apple.com/de-de/guide/iphone/iphea86e5236/ios)
-
-[3] [Spotify: Web Playback SDK und Browser-Unterstützung](https://developer.spotify.com/documentation/web-playback-sdk)
-
-[4] [Spotify: Regeln für Redirect URIs](https://developer.spotify.com/documentation/web-api/concepts/redirect_uri)
+Neue App-Versionen erscheinen als Banner unter der Kopfzeile. Jetzt aktualisieren übernimmt die Version, Später verschiebt sie. Offene Eingaben vorher speichern oder das Verwerfen bestätigen. Während einer Speicherung warten. Bestätigungsdialoge vor endgültigem Löschen und vorhandene Rückgängig-Funktionen bleiben erhalten. Nicht jede endgültige serverseitige Löschung kann wiederhergestellt werden.
