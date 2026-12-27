@@ -94,7 +94,7 @@ Bei App-Änderungen Versionsangaben in `app.js`, `service-worker.js` und den Dat
 
 ## Gemeinsame GrevingApp-Bedienung (Stand 11. Dezember 2026)
 
-Das Kontokästchen und der App-Name öffnen immer die Startseite der jeweiligen App. Der gewählte Startbereich wird beim Öffnen der App verwendet. Anmeldung und Kontoverwaltung sind unter Einstellungen > Konto erreichbar. Das Menü sitzt am Desktop links in der Kopfzeile und auf dem Smartphone als runder 56-Pixel-Button unten rechts.
+Der App-Name öffnet die Startseite. Der gewählte Startbereich wird beim Öffnen der App verwendet. Das runde Kontozeichen oben rechts öffnet die Einstellungen mit Konto, Abgleich, Installation und Hilfe; sein farbiger Punkt zeigt den Stand der Synchronisierung. Die Bereiche der App liegen auf dem Smartphone in einer Leiste am unteren Rand, am Desktop in der Kopfzeile. GrevingBudgets hat nur einen Bereich und deshalb keine Leiste.
 
 Die Einstellungen sind in Darstellung, Konto, app-spezifische Funktionen sowie Daten und App und Hilfe gegliedert. Unter Darstellung stehen Startbereich, Farbschema, Design (Hell/Dunkel), Schriftgröße und Darstellungsdichte. Mit Einstellungen übernehmen speichern.
 
@@ -102,6 +102,6 @@ Das Farbschema wird unter dem eigenen Konto für alle fünf aktualisierten Grevi
 
 Unter Konto lässt sich das eigene Passwort ändern: aktuelles Passwort, neues Passwort mit mindestens acht Zeichen und Wiederholung eingeben; mit Passwort speichern bestätigen. Weitere Kontoregeln prüft Supabase. Falls ein Code erforderlich ist, kann dieser im Formular angefordert und eingegeben werden. Das neue Passwort gilt für dasselbe Konto in allen GrevingApps; andere Apps können eine erneute Anmeldung verlangen. Rollen und Freigaben ändern sich dadurch nicht.
 
-Unter der Kopfzeile steht der Verbindungszustand: Nicht angemeldet, Noch nicht synchronisiert, Synchronisiert, Wird gespeichert / synchronisiert, Offline oder Synchronisierung fehlgeschlagen. Die Datenmodelle bleiben verschieden: Der Status ist keine Zusage, dass jede App alle Daten offline bearbeiten kann. Beachte den jeweils angezeigten Offline-Hinweis.
+Der Verbindungszustand steht unter Einstellungen > App und Hilfe und, sobald etwas zu beachten ist, auch unter der Kopfzeile: Nicht angemeldet, Noch nicht synchronisiert, Synchronisiert, Wird gespeichert / synchronisiert, Offline oder Synchronisierung fehlgeschlagen. Die Datenmodelle bleiben verschieden: Der Status ist keine Zusage, dass jede App alle Daten offline bearbeiten kann. Beachte den jeweils angezeigten Offline-Hinweis.
 
 Neue App-Versionen erscheinen als Banner unter der Kopfzeile. Jetzt aktualisieren übernimmt die Version, Später verschiebt sie. Offene Eingaben vorher speichern oder das Verwerfen bestätigen. Während einer Speicherung warten. Bestätigungsdialoge vor endgültigem Löschen und vorhandene Rückgängig-Funktionen bleiben erhalten. Nicht jede endgültige serverseitige Löschung kann wiederhergestellt werden.
