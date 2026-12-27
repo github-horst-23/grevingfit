@@ -490,3 +490,7 @@ body{background:radial-gradient(ellipse at 50% -15%,#dceaff 0,transparent 46%),v
 .session-submit{display:flex;flex-wrap:wrap}.session-submit>.button{flex:1 1 auto}
 /* Fünf Bereiche passen auch auf sehr schmale Displays. */
 @media(max-width:350px){.ux-has-tabs .ux-tabs>a{padding-inline:0;font-size:11px;letter-spacing:-.2px}}
+
+.toast.show:has(.toast-undo){pointer-events:auto}.toast-undo{min-height:44px}
+.last-values{color:var(--lime)}
+:root[data-scheme][data-theme=dark] :is(.last-values,.training-suggestion b,.stats-record .positive,.group-progress-value.positive){color:var(--ux-tint-text)}
