@@ -80,15 +80,13 @@
       return saved;
     }
 
-    body.addEventListener('beforeinput', event => {
-      if (event.target.name?.startsWith('weight-') && event.data === '.') event.preventDefault();
-    });
     body.addEventListener('input', event => {
       dirty = true;
       event.target.setCustomValidity?.('');
       const form = $('#historyEditForm', body);
       if (form) form.dataset.dirty = 'true';
       const target = event.target;
+      if (target.name?.startsWith('weight-')) cleanWeightInput(target);
       if (target.value && target.name?.startsWith('reps-')) form.elements[target.name.replace('reps-', 'seconds-')].value = '';
       if (target.value && target.name?.startsWith('seconds-')) form.elements[target.name.replace('seconds-', 'reps-')].value = '';
     });
@@ -120,7 +118,7 @@
     body.addEventListener('click', event => {
       const button = event.target.closest('button');
       if (!button) return;
-      if (button.hasAttribute('data-history-cancel')) {dialog.close(); return;}
+      if (button.hasAttribute('data-history-cancel')) {if (dialogLeaveOk(dialog)) dialog.close(); return;}
       if (!button.matches('[data-history-add-exercise],[data-history-remove-exercise],[data-history-add-set],[data-history-remove-set]')) return;
       capture(); dirty = true;
       let focusName;

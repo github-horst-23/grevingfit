@@ -494,3 +494,10 @@ body{background:radial-gradient(ellipse at 50% -15%,#dceaff 0,transparent 46%),v
 .toast.show:has(.toast-undo){pointer-events:auto}.toast-undo{min-height:44px}
 .last-values{color:var(--lime)}
 :root[data-scheme][data-theme=dark] :is(.last-values,.training-suggestion b,.stats-record .positive,.group-progress-value.positive){color:var(--ux-tint-text)}
+
+/* Version 92 */
+.history-link{color:inherit;text-decoration:none}
+.catalog-search{margin:12px 0 0}.catalog-search input{width:100%}
+[data-catalog-group][hidden],[data-catalog-text][hidden]{display:none!important}
+.session-name-field{margin-top:16px}
+.history-detail{scroll-margin-top:12px}
