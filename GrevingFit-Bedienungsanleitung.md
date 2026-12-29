@@ -1,6 +1,6 @@
 # GrevingFit - Bedienungsanleitung
 
-Stand: 27. Dezember 2026. App-Version 91.
+Stand: 29. Dezember 2026. App-Version 92.
 
 Alle Funktionen für Smartphone und Webbrowser. Mit aktuellen Bedienungshinweisen und praktischen Beispielen.
 
@@ -24,7 +24,7 @@ Die Smartphone-Darstellung ist für schmale Bildschirme einschließlich des Sams
 
 ## 02 - Navigation und Startseite
 
-**Heute** zeigt deine Trainingszahlen, Vorlagen und die letzten drei Einheiten. Von hier startest du ein freies Training oder setzt einen gespeicherten Entwurf fort.
+**Heute** zeigt deine Trainingszahlen, Vorlagen und die letzten drei Einheiten. Tippe eine Einheit an, um ihre Details im Verlauf zu öffnen. Von hier startest du ein freies Training oder setzt einen gespeicherten Entwurf fort.
 
 - **Einheiten & Vorlagen:** Vorlagen verwalten und starten.
 
@@ -70,7 +70,9 @@ Bei einem neuen Profil bietet die App einen persönlichen Katalog mit eigenen Be
 
 ### Wenn zwei Datenstände vorhanden sind
 
-Lies den Auswahldialog sorgfältig. Lokale Änderungen und neuere Cloud-Daten können voneinander abweichen. Wähle den gewünschten Stand; eine Auswahl kann den anderen Stand ersetzen. Sichere wichtige Daten vorher als JSON.
+Eigene Änderungen lädt die App automatisch hoch, auch nach einem Training ohne Netz. Ein neuerer Cloud-Stand wird ohne Nachfrage übernommen, wenn auf diesem Gerät nichts Ungesichertes liegt. Gefragt wirst du nur, wenn auf zwei Geräten unterschiedliche Änderungen entstanden sind oder die Daten sich nicht sicher zuordnen lassen.
+
+Lies den Auswahldialog dann sorgfältig. Lokale Änderungen und neuere Cloud-Daten können voneinander abweichen. Wähle den gewünschten Stand; eine Auswahl kann den anderen Stand ersetzen. Sichere wichtige Daten vorher als JSON.
 
 - **Jetzt synchronisieren** in den Einstellungen erneut auslösen, wenn der Abgleich aussteht.
 
@@ -86,7 +88,9 @@ Der Katalog ist individuell für jedes Konto. Änderungen in deinem Profil verä
 
 - Über **Neue Katalogübung** oben im Katalog eine Übung anlegen.
 
-- Name, Muskelgruppe, Satzanzahl und Ziel eintragen; anschließend speichern.
+- Name, Muskelgruppe, Satzanzahl und Ziel eintragen; anschließend speichern. Satzanzahl und Ziel ändern sich nur, wenn du sie selbst bearbeitest.
+
+- Mit **Übung suchen** nach Namen oder Muskelgruppe filtern.
 
 - Die Übung über den Bearbeiten-Knopf anpassen oder mit dem Entfernen-Knopf löschen.
 
@@ -122,9 +126,11 @@ Beim Training ist immer eine Übung groß zu sehen. Die übrigen stehen darunter
 
 Jeder Satz besteht aus **kg**, **Wdh.**, **Sek.** beziehungsweise **Min.** und einem Häkchen. Vorherige Satzwerte werden als Ausgangswerte angezeigt, sofern sie vorhanden sind.
 
-- Gewicht mit Komma eingeben, zum Beispiel **12,5**. Ein Punkt ist im kg-Feld nicht erlaubt.
+- Gewicht mit Komma eingeben, zum Beispiel **12,5**. Ein Punkt wird automatisch zum Komma.
 
 - Wiederholungen und Sekunden als ganze Zahlen ab 0 eintragen.
+
+- Nach dem ersten abgehakten Satz übernehmen noch leere Folgesätze dessen Werte. Sie zählen erst, wenn du sie abhakst.
 
 - Pro Satz entweder Wiederholungen oder eine Dauer verwenden.
 
@@ -147,7 +153,7 @@ Sind alle Sätze einer Übung abgehakt, wird die Übung automatisch fertig. Entf
 
 Der Knopf **Fertig** hakt alle Sätze ab, deren Werte du in diesem Training eingetragen oder geändert hast. Stehen in Sätzen nur die Werte vom letzten Mal und ist noch kein Satz abgehakt, fragt die App nach, ob du sie so ausgeführt hast. Einen bewusst entfernten Haken setzt Fertig nicht wieder.
 
-Du kannst mit Fertig auch eine Übung nach beispielsweise zwei von drei Sätzen abschließen. Der Verlauf zeigt dann einen teilweisen Abschluss.
+Du kannst mit Fertig auch eine Übung nach beispielsweise zwei von drei Sätzen abschließen. Der Verlauf zeigt dann einen teilweisen Abschluss. Ist noch gar kein Satz abgehakt, fragt die App nach.
 
 ### Heute auslassen
 
@@ -157,7 +163,7 @@ Du kannst mit Fertig auch eine Übung nach beispielsweise zwei von drei Sätzen 
 
 Gespeichert wird über **Speichern** oben rechts oder den Knopf am unteren Rand. Vor dem Speichern müssen alle Übungen entweder fertig oder ausgelassen sein; ist noch eine offen, springt die App dorthin. Abgehakte Sätze müssen gültige Werte enthalten. Anschließend wird die Einheit am aktuellen Speichertag protokolliert und eine Zusammenfassung mit Dauer, Volumen und neuen Bestleistungen angezeigt.
 
-> Ein Start vor Mitternacht und Speichern nach Mitternacht ordnet die Einheit dem neuen Speichertag zu. Die angezeigte Trainingsdauer kann auch Unterbrechungen enthalten.
+> Ein Start vor Mitternacht und Speichern nach Mitternacht ordnet die Einheit dem neuen Speichertag zu. Die Trainingsdauer zählt nur die Zeit in der Trainingsansicht. Unterbrechungen durch Verlassen des Trainings und Lücken von mehr als 90 Minuten zählen nicht mit.
 
 ## 09 - Cardio in Minuten oder Sekunden
 
@@ -182,7 +188,15 @@ Fortschrittskurven und Bestleistungen verwenden für Zeitvergleiche weiterhin Se
 
 **Zwischenspeichern** sichert den laufenden Entwurf lokal und führt zur Startseite. Dort kannst du das Training fortsetzen. Ein anderer Trainingsstart kann einen vorhandenen Entwurf ersetzen; lies die Rückfrage vor dem Bestätigen.
 
-Ein Entwurf gehört zum lokalen Profil und diesem Browser beziehungsweise Gerät. Er ist kein abgeschlossenes Training und erscheint noch nicht im Verlauf. Auch beim Abbrechen bleibt der Zwischenstand zum Fortsetzen erhalten.
+Ein Entwurf gehört zum lokalen Profil und diesem Browser beziehungsweise Gerät. Er ist kein abgeschlossenes Training und erscheint noch nicht im Verlauf. Auch das **×** oben links behält den Zwischenstand. **Training verwerfen** löscht ihn nach einer Rückfrage; unmittelbar danach ist **Rückgängig** möglich.
+
+### Freies Training benennen
+
+Bei einem freien Training kannst du unten einen **Namen der Einheit** eintragen. Ohne Eingabe heißt sie „Spontanes Training“.
+
+### Bildschirm
+
+Während des Trainings bleibt der Bildschirm an, soweit Browser und Energiesparmodus das zulassen.
 
 ### Notizen
 
