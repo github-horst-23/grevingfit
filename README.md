@@ -86,6 +86,7 @@ Secret- und Service-Role-Keys gehören niemals ins Frontend oder ins ZIP. Das SQ
 | `history-editor.js` | Nachträgliche Bearbeitung abgeschlossener Einheiten |
 | `auth-session.js` | Lokale Aufbewahrung der Anmeldesitzung |
 | `styles.css` | Darstellung, Smartphone-Layout und Farbschemata |
+| `figtree.woff2`, `figtree-LICENSE.txt` | Schrift Figtree samt Lizenz (SIL Open Font License) |
 | `service-worker.js` | Offline-Dateien und bestätigte App-Updates |
 | `manifest.webmanifest`, `icon.svg`, `icon-*.png` | PWA-Installation und App-Symbol |
 | `supabase-setup.sql` | Tabellen und Zugriffsregeln |
