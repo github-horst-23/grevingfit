@@ -1,7 +1,7 @@
-const VERSION='92';
-const CACHE='grevingfit-v92';
+const VERSION='93';
+const CACHE='grevingfit-v93';
 const CONTROL='grevingfit-update-control';
-const ASSETS=['./greving-ui.js','./greving-ui.css','./','./index.html','./styles.css?v=92','./app.js?v=92','./history-editor.js?v=92','./auth-session.js?v=92','./manifest.webmanifest','./icon.svg?v=92','./icon-180.png?v=92','./icon-192.png?v=92','./icon-512.png?v=92'];
+const ASSETS=['./greving-ui.js','./greving-ui.css','./figtree.woff2','./','./index.html','./styles.css?v=93','./app.js?v=93','./history-editor.js?v=93','./auth-session.js?v=93','./manifest.webmanifest','./icon.svg?v=93','./icon-180.png?v=93','./icon-192.png?v=93','./icon-512.png?v=93'];
 const approvedKey=()=>new URL('./__approved_app_cache__',self.registration.scope).href;
 async function approvedCache(){const state=await caches.open(CONTROL),saved=await state.match(approvedKey());return saved?await saved.text():CACHE}
 async function setApproved(name){const state=await caches.open(CONTROL);await state.put(approvedKey(),new Response(name))}

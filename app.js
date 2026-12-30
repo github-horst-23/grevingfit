@@ -376,7 +376,7 @@ window.addEventListener('resize',updateInputEditingState);
 window.addEventListener('orientationchange',()=>{inputViewportHeight=window.visualViewport?.height||innerHeight;updateInputEditingState()});
 
 // App-Aktualisierung wie in GrevingShop: erst nach ausdrücklicher Bestätigung.
-const APP_VERSION='92';
+const APP_VERSION='93';
 let updateRegistration=null,updateWorker=null,availableVersion='',updateApplying=false,updateReloaded=false;
 function offerUpdate(worker,version){
  if(!worker||!version||version===APP_VERSION||(availableVersion&&Number(version)<Number(availableVersion)))return;
@@ -414,7 +414,7 @@ function setupAppUpdates(){
 
 setupAppUpdates();
 
-const grevingInterface=window.GrevingUX?.mount({app:'fit',name:'GrevingFit',version:'92',url:CLOUD_DEFAULT_CONFIG.url,key:CLOUD_DEFAULT_CONFIG.key,
+const grevingInterface=window.GrevingUX?.mount({app:'fit',name:'GrevingFit',version:'93',url:CLOUD_DEFAULT_CONFIG.url,key:CLOUD_DEFAULT_CONFIG.key,
  profile:'#profileMark',brand:'.brand-name',menu:'#appMenu',toggle:'#menuToggle',sync:'#syncBtn',install:'#installBtn',update:'#updateApp',settings:'#app[data-ux-settings="true"]',
  account:()=>cloudUser,token:async()=>{const {data,error}=await cloudClient.auth.getSession();if(error||!data.session)throw Error('Bitte erneut anmelden.');return data.session.access_token;},
  home:()=>{persistSessionDraft();location.hash='#home';window.scrollTo(0,0);},state:()=>({busy:cloudSaving||cloudCheckBusy,ready:cloudReady}),
